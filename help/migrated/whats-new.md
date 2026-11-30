@@ -6,9 +6,9 @@ exl-id: da46f186-3ff3-422a-af49-31c7405fd584
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: b05fc0d33acf0b594a64f3ad4aa9a5c8e570ab30
+source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
 workflow-type: tm+mt
-source-wordcount: '4748'
+source-wordcount: '4825'
 ht-degree: 1%
 ---
 
@@ -88,6 +88,12 @@ Ogni domanda può essere contrassegnata come necessaria e configurata per consen
 ### Approvazione dell’istruttore o completamento automatico
 
 Gli Autori possono ora scegliere se l’invio dei file richiede l’approvazione dell’Istruttore o se viene completato automaticamente. Questa impostazione è indipendente dal piano di valutazione.
+
+## Supporto LTI per NRPS
+
+Adobe Learning Manager ora legge gli attributi personalizzati degli Allievi tramite l’endpoint facoltativo Names and Role Provisioning Services di Interoperabilità degli Strumenti di apprendimento. Inoltre, le legge dalla richiesta di avvio. Attributi come paese o città vengono memorizzati in campi di profilo raggruppabili. I parametri di avvio richiedono un prefisso obbligatorio affinché Adobe Learning Manager li riconosca. Alcuni sistemi di apprendimento, come Moodle, non supportano questo endpoint. Ulteriori informazioni nella documentazione di integrazione.
+
+[Ulteriori informazioni](/help/migrated/integration-admin/feature-summary/lti-support-for-nrps.md)
 
 ## Server protocollo di contesto modello per l’Assistente Allievo
 
@@ -305,7 +311,6 @@ I visitatori della tua accademia pubblica possono ora riprodurre i contenuti sel
 
 Gli amministratori ora possono scegliere i cataloghi specifici che appaiono nell&#39;accademia pubblica. Solo questi cataloghi possono essere sfogliati da visitatori anonimi e indicizzati da motori di ricerca e assistenti di intelligenza artificiale, quindi i corsi di prova o i contenuti interni rimangono privati.
  
-
 ### Trova in motori di ricerca e assistenti AI (Beta)
 
 Adobe Learning Manager può ora rendere la tua accademia pubblica reperibile da motori di ricerca come Google e da assistenti AI come ChatGPT, Claude e Gemini. I tuoi corsi possono quindi essere visualizzati nei risultati della ricerca e nelle risposte generate dall&#39;intelligenza artificiale, attribuite alla tua accademia.
