@@ -3,9 +3,9 @@ user-guide-title: Guida su Adobe Learning Manager
 breadcrumb-title: Learning Manager
 user-guide-description: Documentazione di Adobe Learning Manager
 nudge: true
-source-git-commit: b41600793d54a08999e5e4aacf29840dd4365b33
+source-git-commit: f00d2be7e631c4c16cde39f504897731a12acd37
 workflow-type: tm+mt
-source-wordcount: '1946'
+source-wordcount: '1941'
 ht-degree: 31%
 ---
 
@@ -433,7 +433,6 @@ ht-degree: 31%
   * [Come inviare un ticket di supporto all&#39;Experience League](/help/migrated/how-to-submit-support-ticket.md)
   * [Creazione di un account di prova in Adobe Learning Manager](/help/migrated/create-trial-account.md)
 * Modifiche API {#api-changes}
-  * [Report utente incrementale (API processo)](/help/migrated/incremental-user-report.md)
   * [Modifiche alle API nella versione di dicembre 2026](/help/migrated/api-changes-dec-2026.md)
   * [Modifiche alle API nella versione di settembre 2026](/help/migrated/api-changes-sep-2026.md)
   * [Modifiche alle API nella versione di agosto 2026](/help/migrated/api-changes-august-2026.md)
