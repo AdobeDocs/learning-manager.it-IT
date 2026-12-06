@@ -418,7 +418,7 @@ Una volta pubblicato un ruolo, le quattro impostazioni seguenti vengono bloccate
 
 ### Spessori argomento
 
-****Descrizione:**** Percentuale assegnata a ciascun argomento di valutazione (ad esempio, Gestione obiezioni = 25% e Conoscenza del prodotto = 30%). Tutti i pesi per argomento devono essere pari al 100%.
+**&#x200B;**&#x200B;Descrizione:**&#x200B;** Percentuale assegnata a ciascun argomento di valutazione (ad esempio, Gestione obiezioni = 25% e Conoscenza del prodotto = 30%). Tutti i pesi per argomento devono essere pari al 100%.
 
 **Perché è bloccato:** Il peso degli argomenti determina direttamente la modalità di calcolo dei punteggi. La modifica apportata dopo la pubblicazione avrebbe significato assegnare un punteggio agli Allievi precedenti in base a criteri diversi rispetto a quelli successivi. I dati storici sulle prestazioni non sarebbero più comparabili e le valutazioni completate potrebbero essere invalidate.
 
