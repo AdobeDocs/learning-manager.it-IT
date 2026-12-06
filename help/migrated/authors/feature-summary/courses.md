@@ -7,9 +7,9 @@ exl-id: c5257796-0afa-4021-bd17-d3f1e9a86948
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: f752ede2a7b2980bad014fcbcaa2d7028d695321
+source-git-commit: f087a34e49c4bb160e5a92797415abc637ff5934
 workflow-type: tm+mt
-source-wordcount: '12311'
+source-wordcount: '12319'
 ht-degree: 47%
 ---
 # Creazione, modifica e pubblicazione di corsi
@@ -151,7 +151,7 @@ Dopo aver abilitato Gradebook, aggiungi i moduli di contenuto e assegna una perc
 >
 >Non è necessario che la scala di punteggio corrisponda tra i tipi di recapito. Una sessione in classe con un punteggio su 100 e un modulo SCORM con un punteggio su 10 possono coesistere nello stesso Gradebook. La formula normalizza automaticamente ogni contributo.
 
-### Aggiungere un modulo di invio basato su team in Adobe Learning Manager
+### Aggiungere un modulo di invio basato su team in Adobe Learning Manager {#add-team-based-submission-module}
 
 Aggiungi un modulo di invio di file basato su team in modo che un membro del team possa caricare un file per l’intero team e scegliere come rivederlo e classificarlo.
 
@@ -160,33 +160,27 @@ Un modulo di invio di file basato su team consente a un Allievo di inviare un fi
 ### Aggiungere il modulo a un corso
 
 1. Accedi a Adobe Learning Manager come Autore.
-
-1. Nell’app Autore, crea un corso o apri un corso non pubblicato.
-
-1. Aggiungi un nuovo modulo attività.
-
-1. Selezionare il tipo di attività di invio file.
-
-1. Seleziona l’opzione basata sul team. L’opzione Individuale è il precedente modulo di invio dei file per singoli Allievi.
+2. Nell’app Autore, crea un corso o apri un corso non pubblicato.
+3. Aggiungi un nuovo modulo attività.
+4. Selezionare il tipo di attività di invio file.
+5. Seleziona l’opzione basata sul team. L’opzione Individuale è il precedente modulo di invio dei file per singoli Allievi.
 
    ![](assets/Group-Team-submission-and-rubric-based-assessments-image4.png)
 
-1. Seleziona l’istruttore o gli istruttori.
-
-1. Imposta la durata del modulo.
+6. Seleziona l’istruttore o gli istruttori.
+7. Imposta la durata del modulo.
 
 Un corso può includere moduli di invio singoli e basati su team. Tutti i moduli basati sul team in un’istanza del corso condividono gli stessi team.
 
 ### Scegliere le opzioni di revisione e punteggio
 
 1. Apri il modulo di invio file basato su team.
-
-1. Scegliere se **È richiesta l&#39;approvazione del revisore**.
+2. Scegliere se **È richiesta l&#39;approvazione del revisore**.
 
    * Se la attivi, un istruttore deve approvare o rifiutare ogni invio prima che il modulo venga completato.
    * Se lo disattivi, il modulo viene completato per tutti i membri del team non appena il team lo invia.
 
-1. Scegliere un metodo di assegnazione punteggio:
+3. Scegliere un metodo di assegnazione punteggio:
 
    * Seleziona l’assegnazione manuale dei punteggi per consentire all’istruttore di inserire un punteggio complessivo.
    * Selezionare il punteggio basato su criteri per calcolare il punteggio in base ai punti di ogni opzione del piano di valutazione. Questo metodo richiede un piano di valutazione.
@@ -206,10 +200,8 @@ Un piano di valutazione è la serie di domande che gli istruttori usano per valu
 #### Attiva il piano di valutazione
 
 1. Attivare il piano di valutazione.
-
-1. Inserire una descrizione della valutazione.
-
-1. Scegli se gli Allievi possono visualizzare il piano di valutazione prima di inviarlo. Questa opzione è disattivata per impostazione predefinita. Gli Allievi visualizzano la descrizione della valutazione e quella di ogni criterio. Non visualizzano le opzioni di risposta, i punti o il peso.
+2. Inserire una descrizione della valutazione.
+3. Scegli se gli Allievi possono visualizzare il piano di valutazione prima di inviarlo. Questa opzione è disattivata per impostazione predefinita. Gli Allievi visualizzano la descrizione della valutazione e quella di ogni criterio. Non visualizzano le opzioni di risposta, i punti o il peso.
 
    ![Impostazioni del piano di valutazione per un modulo di invio di file](assets/Group-Team-submission-and-rubric-based-assessments-image6.png "Impostazioni del piano di valutazione")
 
@@ -221,7 +213,7 @@ Un piano di valutazione è la serie di domande che gli istruttori usano per valu
 
    ![Definire l&#39;opzione dei parametri con il campo Parametro/Domanda](assets/Group-Team-submission-and-rubric-based-assessments-image7.png "Definire i parametri")
 
-1. Selezionare il tipo di parametro:
+2. Selezionare il tipo di parametro:
 
    * **Obiettivo:** l&#39;istruttore seleziona le opzioni di risposta. Aggiungi le opzioni.
 
@@ -231,18 +223,15 @@ Un piano di valutazione è la serie di domande che gli istruttori usano per valu
 
      ![Parametro soggettivo con risposta descrittiva](assets/Group-Team-submission-and-rubric-based-assessments-image9.png "Parametro soggettivo")
 
-1. Per un parametro obiettivo con punteggio basato su criteri, immettere punti a numero intero per ogni opzione. Sono consentiti numeri negativi. Ogni opzione richiede un valore in punti.
-
-1. Scegliete le impostazioni dei parametri:
+3. Per un parametro obiettivo con punteggio basato su criteri, immettere punti a numero intero per ogni opzione. Sono consentiti numeri negativi. Ogni opzione richiede un valore in punti.
+4. Scegliete le impostazioni dei parametri:
 
    * **Obbligatorio:** l&#39;istruttore deve rispondere al parametro. I parametri che non sono obbligatori mostrano un tag facoltativo per l’istruttore.
    * **Consenti commenti revisore:** L&#39;istruttore può aggiungere commenti al parametro. Questa opzione viene visualizzata solo per i parametri degli obiettivi.
 
-1. Per consentire agli istruttori di aggiungere un commento per l’intero piano di valutazione, attiva i commenti generali.
-
-1. Ripetere per ogni domanda.
-
-1. Seleziona **Salva**.
+5. Per consentire agli istruttori di aggiungere un commento per l’intero piano di valutazione, attiva i commenti generali.
+6. Ripetere per ogni domanda.
+7. Seleziona **Salva**.
 
 >[!NOTE]
 >
@@ -320,29 +309,25 @@ La creazione automatica dei team funge da fallback quando gli istruttori non cre
 
 Il corso deve includere un modulo di invio basato su team. Ogni istanza deve avere una data di inizio.
 
-## Impostare le regole del team per un corso
+### Impostare le regole del team per un corso
 
 1. Nell’app Autore, apri un corso che abbia un modulo di invio basato su team.
-
-1. Apri le impostazioni del corso, quindi trova l&#39;impostazione **Formazione automatica del team per gli invii di team**. Viene visualizzato solo quando il corso dispone di almeno un modulo di invio di file basato su team.
-
-1. Seleziona **Abilita**.
+2. Apri le impostazioni del corso, quindi trova l&#39;impostazione **Formazione automatica del team per gli invii di team**. Viene visualizzato solo quando il corso dispone di almeno un modulo di invio di file basato su team.
+3. Seleziona **Abilita**.
 
    ![Abilita opzione per la formazione automatica del team nelle impostazioni del corso](assets/Group-Team-submission-and-rubric-based-assessments-image10.png "Abilita formazione automatica del team")
 
-1. Verifica la **pianificazione della formazione del team**. Se l’amministratore ha attivato l’impostazione dell’account, viene visualizzato il numero di giorni impostati. I team vengono creati molti giorni prima della data di inizio dell’istanza.
-
-1. Facoltativo: per modificare il numero di giorni per questo corso, selezionare **Modifica**, selezionare **Sì** nell&#39;avviso, quindi immettere un nuovo numero.
+4. Verifica la **pianificazione della formazione del team**. Se l’amministratore ha attivato l’impostazione dell’account, viene visualizzato il numero di giorni impostati. I team vengono creati molti giorni prima della data di inizio dell’istanza.
+5. Facoltativo: per modificare il numero di giorni per questo corso, selezionare **Modifica**, selezionare **Sì** nell&#39;avviso, quindi immettere un nuovo numero.
 
    ![Avviso visualizzato durante la modifica della pianificazione della formazione del team](assets/Group-Team-submission-and-rubric-based-assessments-image11.png "Avviso di modifica")
 
-1. Modificate il valore in un valore diverso.
+6. Modificate il valore in un valore diverso.
 
    ![Campo valore pianificazione formazione team](assets/Group-Team-submission-and-rubric-based-assessments-image12.png "Valore pianificazione formazione team")
 
-1. Verifica la **pianificazione della formazione del team**. Inizia con il valore dell’account. Per utilizzare un lead time diverso, immettere un nuovo numero di giorni.
-
-1. Scegli come formare i team. Immetti 1 o versione successiva. Un team può avere fino a 100 membri.
+7. Verifica la **pianificazione della formazione del team**. Inizia con il valore dell’account. Per utilizzare un lead time diverso, immettere un nuovo numero di giorni.
+8. Scegli come formare i team. Immetti 1 o versione successiva. Un team può avere fino a 100 membri.
 
    * Seleziona **Membri per team** e immetti il numero di Allievi per ogni team.
 
@@ -352,7 +337,7 @@ Il corso deve includere un modulo di invio basato su team. Ogni istanza deve ave
 
      ![Opzione Numero di team](assets/Group-Team-submission-and-rubric-based-assessments-image14.png "Numero di team")
 
-1. Salva le modifiche e quindi pubblica il corso.
+9. Salva le modifiche e quindi pubblica il corso.
 
 >[!WARNING]
 >
@@ -360,29 +345,30 @@ Il corso deve includere un modulo di invio basato su team. Ogni istanza deve ave
 
 ![Corso pubblicato con impostazioni automatiche di formazione del team](assets/Group-Team-submission-and-rubric-based-assessments-image15.png "Impostazioni del corso pubblicato")
 
-## Impostare la data di inizio dell&#39;istanza
+### Impostare la data di inizio dell&#39;istanza
 
 1. Apri l’istanza del corso.
-
-1. Immetti una data di inizio e seleziona **Salva**.
+2. Immetti una data di inizio e seleziona **Salva**.
 
    ![Campo data di inizio istanza](assets/Group-Team-submission-and-rubric-based-assessments-image16.png "Data di inizio istanza")
 
 I team vengono creati alle ore 12:00 del giorno di lead time, nel fuso orario dell’istanza. Ad esempio, con un lead time di 3 giorni, i team vengono creati alle ore 12:00 di tre giorni prima della data di inizio. La data di inizio imposta solo questa ora. Non blocca l&#39;iscrizione.
 
-## Modificare le regole del team dopo la pubblicazione
+### Modificare le regole del team dopo la pubblicazione
 
 Puoi modificare la regola, **Membri per team** o **Numero di team** in qualsiasi momento. La modifica si applica a tutte le istanze, ma ha effetto solo se i team non sono ancora stati creati. I team già esistenti non vengono mai raggruppati.
 
-## Utilizzo di corsi basati su team nei percorsi di apprendimento
+### Utilizzo di corsi basati su team nei percorsi di apprendimento
 
 I team appartengono all’istanza del corso. Se aggiungi un corso basato su team a un percorso di apprendimento, imposta il lead time e la data di inizio sull’istanza del corso e non sul percorso di apprendimento. Per informazioni sulla divisione degli Allievi, consulta Impostazioni e limiti del team.
 
-## Risoluzione dei problemi
+### Risoluzione dei problemi
 
-**I team non sono stati creati per un&#39;istanza.** Verifica che l’istanza abbia una data di inizio. La creazione automatica non viene eseguita senza. Verifica anche che la formazione automatica del team sia attivata per il corso. Non sono stati creati team per un&#39;istanza che inizia a breve.
+**I team non sono stati creati per un&#39;istanza.**
+Verifica che l’istanza abbia una data di inizio. La creazione automatica non viene eseguita senza. Verifica anche che la formazione automatica del team sia attivata per il corso. Non sono stati creati team per un&#39;istanza che inizia a breve.
 
-**Impossibile trovare l&#39;impostazione a livello di corso.** L’impostazione viene visualizzata solo quando il corso dispone di almeno un modulo basato su team. Aggiungetene uno prima di pubblicarlo.
+**Impossibile trovare l&#39;impostazione a livello di corso.**
+L’impostazione viene visualizzata solo quando il corso dispone di almeno un modulo basato su team. Aggiungetene uno prima di pubblicarlo.
 
 **Le regole sono state modificate, ma i team non sono stati modificati.** Le regole vengono applicate solo se i team non sono stati creati per l&#39;istanza. Per modificare i team esistenti, chiedi all&#39;istruttore di modificarli.
 

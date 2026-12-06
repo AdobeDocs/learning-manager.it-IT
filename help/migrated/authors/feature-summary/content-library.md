@@ -6,7 +6,7 @@ exl-id: cc19eca6-6b47-44b2-ad23-2d7ad8975f65
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 7c599e5211bf787e8cdb0d323fa2626d1938e71c
 workflow-type: tm+mt
 source-wordcount: '6083'
 ht-degree: 33%
@@ -803,7 +803,7 @@ Per ulteriori informazioni, vedere questo [blog](https://elearning.adobe.com/202
 
 Adobe Learning Manager ora offre agli autori opzioni più chiare per gestire gli aggiornamenti dei contenuti. Gli Autori possono aggiornare i contenuti già disponibili in un corso. Quando viene aggiunta una nuova versione, il numero di versione viene visualizzato accanto al contenuto.
 
-Quando un Amministratore visita un corso con contenuti aggiornati, vedrà un pulsante Aggiorna accanto alla nuova versione. Gli Amministratori visualizzeranno anche chiare opzioni di aggiornamento per scegliere come la nuova versione dei contenuti viene applicata agli Allievi.
+Quando un Autore visita un corso che ha contenuti aggiornati, vedrà un pulsante Aggiorna accanto alla nuova versione. Gli Autori visualizzeranno anche opzioni di aggiornamento chiare per scegliere come la nuova versione dei contenuti viene applicata agli Allievi.
 
 | Stato Allievo | Aggiorna ora | Aggiorna alla fine | Aggiornamento non avviato |
 |---|---|---|---|
@@ -813,6 +813,8 @@ Quando un Amministratore visita un corso con contenuti aggiornati, vedrà un pul
 | Completata | V2 * | V2 * | V1 (conservato) |
 
 (*) Indica che il modulo verrà reimpostato quando la versione viene aggiornata.
+
+![](assets/content-expiration-date.png)
 
 Con l’aggiornamento non avviato, gli allievi che hanno già completato il corso continuano a visualizzare la versione del contenuto originale (V1). In questo modo si evitano problemi di riproduzione imprevisti e si garantisce un’esperienza uniforme per gli Allievi che rivedono i corsi completati.
 

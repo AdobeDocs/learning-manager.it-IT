@@ -1,9 +1,9 @@
 ---
 title: Visualizzazioni nel Report Builder
 description: Crea grafici e dashboard dai report salvati nel Report Builder Adobe Learning Manager per confrontare gruppi, individuare le tendenze e condividere i risultati.
-source-git-commit: 27a1b9f6669097ce85d1c4994537fb8cdf571abe
+source-git-commit: acea248d4250f987f6e8d69cdea9865b7dc33b9f
 workflow-type: tm+mt
-source-wordcount: '3975'
+source-wordcount: '4187'
 ht-degree: 0%
 ---
 
@@ -57,6 +57,37 @@ Scegliere il tipo di grafico in base alla domanda a cui si desidera rispondere.
 
 Crea un grafico da un report salvato per visualizzare immediatamente i dati relativi a iscrizione, completamento o tempo impiegato. Il grafico viene configurato una volta e viene ricavato dai dati del report ogni volta che viene aperto.
 
+## Tempo di caricamento del grafico e prestazioni {#chart-load-time}
+
+### Funzionamento della visualizzazione {#how-visualization-works}
+
+Un grafico è basato su un report di Report Builder e un dashboard può combinare grafici di diversi report. Per poter tracciare il grafico di un report, è necessario caricarlo correttamente. Il tempo di caricamento del grafico dipende quindi dai dati del report e non solo dal grafico.
+
+### Effetti sul tempo di caricamento del grafico {#load-time-factors}
+
+I seguenti fattori si combinano per determinare il tempo necessario per caricare un grafico:
+
+* **Filtri applicati.** I filtri che riducono i dati elaborati hanno l&#39;effetto maggiore.
+* **Quantità di dati nel report.** Ad esempio, il numero di iscrizioni, utenti, gruppi di utenti o completamenti.
+* **Set di dati e colonne.** Numero di set di dati e colonne specifiche combinati nel report.
+* **Complessità del grafico.** Numero di dimensioni e misure, conteggi distinti, medie e grafici pivot.
+
+### Dove i grafici vengono caricati in modo affidabile {#charts-expected-to-work}
+
+* Grafici basati su modelli esistenti o su modelli estesi con campi correlati logicamente da set di dati già presenti nel modello.
+* Report in cui i filtri, ad esempio un intervallo di date, riducono sufficientemente i dati elaborati.
+
+### Dove i grafici non possono essere caricati {#charts-may-not-work}
+
+* Quando il report elabora un volume di dati molto elevato, è possibile che i grafici si interrompano o non vengano caricati. Ciò è più probabile nei modelli che partecipano a gerarchie di manager, gruppi di utenti e iscrizioni.
+* Una richiesta di grafico che viene eseguita più a lungo del limite di tempo viene interrotta e nel grafico viene visualizzato un messaggio di errore.
+
+### Miglioramento del tempo di caricamento dei grafici {#improve-load-time}
+
+* Restringere l&#39;intervallo di date, ad esempio la data di iscrizione, in modo che il report copra meno dati.
+* Aggiungi filtri, come gruppo di utenti, corso, oggetto di apprendimento o Manager, per ridurre il volume.
+* Riduzione della complessità. Utilizzare un numero inferiore di dimensioni e misure per grafico ed evitare di combinare set di dati non necessari.
+
 ### Prima di creare un grafico {#before-you-create-chart}
 
 Conferma quanto segue:
@@ -64,7 +95,7 @@ Conferma quanto segue:
 * **Salvare il report.** L&#39;opzione per aggiungere un grafico viene visualizzata nella pagina Report Builder dopo il salvataggio del report.
 * **Utilizza il tuo report.** Duplicare un report condiviso per creare una copia personalizzata e quindi utilizzarlo per creare grafici.
 * **Controllare le dimensioni.** Impossibile tracciare un report con più di 10 milioni di righe. Un report riepilogativo con più di 10.000 punti dati non viene tracciato. Consulta Limiti del grafico e del dashboard.
-* **Ottimizzare i dati per la visualizzazione.** Applica filtri appropriati a livello di report o grafico per limitare la quantità di dati tracciati. Il tempo necessario per caricare un grafico dipende da fattori quali il volume dei dati del report, l&#39;intervallo di date selezionato e la combinazione di set di dati e tabelle utilizzate nel report. Il caricamento dei report che elaborano volumi di dati di grandi dimensioni o combinazioni complesse di dataset potrebbe richiedere più tempo o potrebbe richiedere più tempo. In tal caso, restringere i filtri o l&#39;intervallo di date e riprovare.
+* **Ottimizzare i dati per la visualizzazione.** Applica filtri a livello di report o grafico per limitare i dati tracciati. Vedere [Tempo di caricamento grafico e prestazioni](#chart-load-time).
 * **Conoscere le colonne.** L&#39;asse X (dimensione) e l&#39;asse Y (misura) del grafico derivano dalle colonne del report. Per riepilogare il report stesso, utilizzare **Raggruppa per** e aggregare. Per ulteriori informazioni, vedere Applicare raggruppamenti e aggregazioni.
 
 ### Configurare un grafico {#configure-chart}

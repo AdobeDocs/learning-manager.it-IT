@@ -6,9 +6,9 @@ exl-id: 7047c89f-5f1c-4e0a-a908-20ef0eb9667d
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: d0e6ca1bc7e74c18b555ee253caae2ee4b7c8943
 workflow-type: tm+mt
-source-wordcount: '2307'
+source-wordcount: '2430'
 ht-degree: 1%
 ---
 # Impostazioni avanzate in Adobe Learning Manager
@@ -322,6 +322,23 @@ Per ulteriori informazioni, visualizzare [Gestione festività](../../../getting-
 Crea e gestisci una libreria di aule fisiche o virtuali. Questi percorsi possono essere utilizzati dagli Autori e dagli Amministratori per configurare eventi di formazione ILT (Instructor-Led Training). La funzione assicura che i dettagli dell&#39;aula, come i limiti dei posti e le informazioni sulla posizione, siano preconfigurati e facilmente accessibili.
 
 Per ulteriori informazioni, vedere [Aggiungere aule in Adobe Learning Manager](/help/migrated/administrators/feature-summary/classroom.md).
+
+## Catalogo pubblico
+
+L’impostazione Catalogo pubblico in Adobe Learning Manager consente agli amministratori di rendere i contenuti di apprendimento accessibili ai visitatori senza dover effettuare l’accesso. Gli amministratori possono controllare quali cataloghi sono disponibili pubblicamente, configurare il modo in cui i motori di ricerca e gli assistenti AI scoprono le pagine di apprendimento pubbliche e impostare la distribuzione dei dati per esperienze di apprendimento personalizzate o headless utilizzando endpoint di servizio e domini consentiti.
+
+<!-- Administrators can control which catalogs are publicly available, enable content playback for eligible learning modules, and configure how search engines and AI assistants discover public learning pages.-->
+
+**Punti chiave**
+
+- Seleziona cataloghi specifici o rendi tutti i cataloghi accessibili al pubblico.
+- Consenti ai visitatori di sfogliare corsi, percorsi di apprendimento e certificazioni senza accedere.
+  <!-- Enable content playback for supported self-paced learning modules marked for public consumption by authors.-->
+- Configurare l&#39;individuazione pubblica e controllare l&#39;accesso per i crawler di ricerca e di intelligenza artificiale.
+- Configura i metadati predefiniti e individuali degli oggetti di apprendimento.
+- Gestisci le impostazioni di distribuzione dei dati per esperienze di apprendimento personalizzate o headless.
+
+Per ulteriori informazioni, consulta [Apprendimento senza accesso in Adobe Learning Manager](../non-logged-in-experience.md).
 
 ## Report
 

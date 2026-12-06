@@ -6,9 +6,9 @@ exl-id: f876ff9a-69d0-4317-883e-5d4a947aba29
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '1637'
+source-wordcount: '1662'
 ht-degree: 0%
 ---
 
@@ -97,6 +97,8 @@ Un autore crea ogni gioco di ruolo da materiali che fornisce: documenti di rifer
 ## Funzionamento del punteggio
 
 Ogni gioco di ruolo produce un punteggio complessivo composto da un **punteggio della conoscenza** (se l’Allievo ha coperto gli argomenti richiesti e fornito informazioni accurate) e un **punteggio dello stile** (come l’Allievo ha comunicato: ritmo, chiarezza, parole di riempimento, lunghezza della frase ed energia). Gli autori impostano il peso di ogni componente quando configurano lo scenario. Comprendere la scomposizione completa di come vengono calcolati questi punteggi e come interpretare un report. Informazioni sul [rapporto sulle prestazioni dell&#39;istruttore virtuale](/help/migrated/learners/feature-summary/virtual-coach/understand-virtual-coach-performance-report.md).
+
+Il punteggio minimo, il peso degli argomenti e il rapporto conoscenza/stile vengono bloccati una volta pubblicato il gioco di ruolo. Per ulteriori informazioni, visualizzare [Impostazioni bloccate dopo la pubblicazione](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing).
 
 ## Funzionalità principali
 
