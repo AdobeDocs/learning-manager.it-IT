@@ -164,7 +164,7 @@ Non copiare cookie del browser, credenziali di sessione del browser o altre inte
 
 ### Ottenere un token di accesso Allievo {#obtain-token}
 
-L’endpoint A2A utilizza il flusso standard del codice di autorizzazione Adobe Learning Manager OAuth 2.0. Tutti gli URL OAuth utilizzano lo stesso `<your-alm-domain>` della scheda agente. Per informazioni dettagliate, consultare il [Manuale per sviluppatori](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual).
+L’endpoint A2A utilizza il flusso standard del codice di autorizzazione Adobe Learning Manager OAuth 2.0. Tutti gli URL OAuth utilizzano lo stesso `<your-alm-domain>` della scheda agente. Per informazioni dettagliate, consultare il [Manuale per sviluppatori](https://experienceleague.adobe.com/it/docs/learning-manager/using/integration/developer-manual).
 
 1. **Registrare un&#39;applicazione.** Un amministratore dell’integrazione crea un’applicazione in Adobe Learning Manager (*Integration Admin → Applications → Register*) con l’URL di reindirizzamento e gli ambiti `learner:read` e `learner:write`. `learner:write` è necessario per le azioni che modificano i dati dell’Allievo, ad esempio il salvataggio di un percorso di apprendimento personalizzato. Annota `client_id` e `client_secret`.
 2. **Invia l’Allievo per accedere.**
