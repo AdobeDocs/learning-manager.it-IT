@@ -3,9 +3,9 @@ description: Creazione, gestione e ritiro di server Model Context Protocol in Ad
 jcr-language: en_us
 title: Configurare un server Model Context Protocol
 exl-id: 3130c36d-e63e-4cd6-b0ed-561371b9b261
-source-git-commit: 89aa1b5ab02eed8a61507ab162fcbbd384e6c5fc
+source-git-commit: 7e1fc94ef04248d9fe863ceedd7c9b2b4d9e5e97
 workflow-type: tm+mt
-source-wordcount: '694'
+source-wordcount: '740'
 ht-degree: 1%
 ---
 
@@ -29,23 +29,23 @@ Ogni server MCP registra un’applicazione client OAuth 2.0 che autorizza i clie
    * **Nome server:** Immettere un nome composto da un massimo di 50 caratteri.
    * **Descrizione:** Immettere una breve descrizione di massimo 150 caratteri.
    * **URL:** Immettere l&#39;URL dell&#39;azienda o dell&#39;applicazione.
-   * **Domini di reindirizzamento:** Immettere il dominio di ogni client di intelligenza artificiale che si connetterà, ad esempio [http://\*.chatgpt.com](https://encoded-592c9deb-987b-4562-aa3c-9fa3d37d83e9.uri/http%3a%2f%2f*.chatgpt.com) o [http://\*.claude.ai](https://encoded-592c9deb-987b-4562-aa3c-9fa3d37d83e9.uri/http%3a%2f%2f*.claude.ai). Questo campo è obbligatorio.
+   * **Domini di reindirizzamento:** Immettere il dominio HTTPS di ogni client di intelligenza artificiale che si connetterà, un dominio per riga. Ad esempio, immetti https://chatgpt.com o https://claude.ai. Immettere solo il dominio e non l&#39;URL di richiamata completo e non includere un percorso o parametri di query. Questo campo è obbligatorio.
 
-   ![](assets/2_Administrator--Configure-MCP-image1.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image1.png)
 
 5. Seleziona **Avanti**.
 6. Nella pagina **Strumenti disponibili**, esamina gli strumenti per gli allievi esposti dal server. Fornire descrizioni dettagliate, contestuali e specifiche per gli strumenti MCP.Fornire descrizioni dettagliate e contestuali per ciascuno strumento. Una descrizione precisa aiuta i client compatibili con MCP a selezionare e richiamare lo strumento appropriato. Include lo scopo dello strumento, le attività supportate, gli input previsti e i casi d&#39;uso tipici.
 
-   ![](assets/2_Administrator--Configure-MCP-image2.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image2.png)
 
    Seleziona **Visualizza** per ciascuno strumento per visualizzare le istruzioni che indicano quando è selezionato e come risponde lo strumento.
 
-   ![](assets/2_Administrator--Configure-MCP-image3.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image3.png)
 
 7. Seleziona **Credenziali client** nel riquadro di navigazione a sinistra.
 8. Copia l&#39;**URL endpoint MCP**, l&#39;**ID client** e la **chiave privata**. Selezionare **Copia** accanto a ogni valore.
 
-   ![](assets/2_Administrator--Configure-MCP-image4.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image4.png)
 
 9. Selezionare **Chiudi**.
 
@@ -62,16 +62,16 @@ Una descrizione dello strumento indica al client AI quando selezionare lo strume
 1. Nella pagina **Strumenti disponibili**, selezionate il menu **Azioni** per uno strumento.
 2. Selezionare **Configurazione strumento MCP** \> **Modifica**.
 
-   ![](assets/2_Administrator--Configure-MCP-image5.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image5.png)
 
 3. Nella finestra di dialogo **Strumento di modifica**, aggiornare **Istruzioni/Descrizione**.
 
-   ![](assets/2_Administrator--Configure-MCP-image6.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image6.png)
 
 4. In **Suggerimenti di esempio**, modificare i prompt. Per aggiungere una richiesta, seleziona **Aggiungi un altro esempio**.
 5. Seleziona **Salva**.
 
-Per ripristinare la formulazione originale di uno strumento, selezionate il menu **Azioni** per lo strumento, quindi selezionate **Configurazione strumento MCP** \> **Ripristina**.
+Per ripristinare la formulazione originale di uno strumento, selezionate il menu **Azioni** per lo strumento, quindi selezionate **Configurazione strumento MCP** > **Ripristina**.
 
 ## Modificare un server MCP
 
@@ -101,6 +101,9 @@ Create un nuovo server e assegnate le nuove credenziali all&#39;amministratore d
 
 **Il client AI utilizza lo strumento errato.**
 Esaminare le descrizioni degli strumenti modificate. Selezionare **Ripristina** per ripristinare la formulazione originale.
+
+**Se si seleziona Avanti durante l&#39;installazione, viene restituito il messaggio &quot;Non fornire parametri di percorso o query&quot;.**
+Controlla **Domini di reindirizzamento** nella pagina dei dettagli dell&#39;applicazione. Sostituisci qualsiasi URL di richiamata completo con il relativo dominio HTTPS. Ad esempio, sostituire https://claude.ai/api/mcp/auth_callback con https://claude.ai. Rimuovere tutti i parametri di query, quindi continuare l&#39;installazione.
 
 ## Procedure ottimali
 

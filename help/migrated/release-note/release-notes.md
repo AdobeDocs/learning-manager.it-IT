@@ -7,9 +7,9 @@ exl-id: ae9251b6-5326-42c2-881e-2ab3393d9e17
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
+source-git-commit: 20a0924f2fb9abe907806aae75fc4da118c33c84
 workflow-type: tm+mt
-source-wordcount: '40424'
+source-wordcount: '40487'
 ht-degree: 55%
 ---
 # Note sulla versione di Adobe Learning Manager
@@ -20,7 +20,7 @@ ht-degree: 55%
   <tr>
    <td><img src="assets/cp-prime-appicon-88x84.png"></td>
    <td>
-    <p><a href="https://business.adobe.com/it/products/learning-manager/adobe-learning-manager.html">Adobe Learning Manager</a> was launched in August 2015. As part of our continuous improvement efforts to enhance the product, we have been rolling out regular updates. Read on to know the features enhanced/issues fixed in update releases.<br></p></td>
+    <p><a href="https://business.adobe.com/products/learning-manager/adobe-learning-manager.html">Adobe Learning Manager</a> was launched in August 2015. As part of our continuous improvement efforts to enhance the product, we have been rolling out regular updates. Read on to know the features enhanced/issues fixed in update releases.<br></p></td>
   </tr>
  </tbody>
 </table>
@@ -77,15 +77,15 @@ L’Hub live ora supporta sessioni con un massimo di 5.000 partecipanti, sottoti
 
 [Ulteriori informazioni](/help/migrated/administrators/feature-summary/safe-exam-browser.md)
 
-**Miglioramenti senza accesso:** Learning Manager ora consente l’accesso controllato ai contenuti di apprendimento senza richiedere agli utenti di accedere.
+**Miglioramenti dell&#39;esperienza senza accesso:** Adobe Learning Manager introduce Public Catalog, una pagina di configurazione centralizzata che consente agli amministratori di gestire l&#39;accesso del pubblico ai contenuti di apprendimento e di controllare il modo in cui le offerte di apprendimento vengono scoperte dai visitatori non connessi, dai motori di ricerca e dagli assistenti dell&#39;intelligenza artificiale.
 
-* **Utilizzo dei contenuti senza accesso:** Gli amministratori attivano o disattivano l&#39;accesso senza accesso per l&#39;account. Gli Autori rendono disponibile un intero corso, o moduli specifici, senza effettuare l’accesso. I percorsi di apprendimento e le certificazioni seguono le impostazioni dei corsi al loro interno. È supportato solo il contenuto a ritmo personalizzato.
-* **Cataloghi pubblici:** Gli amministratori scelgono quali cataloghi visualizzare nell&#39;Accademia pubblica.
-* **Individuazione da parte di motori di ricerca e assistenti di intelligenza artificiale (Beta):** Le accademie pubbliche possono essere scoperte da motori di ricerca e assistenti di intelligenza artificiale. Ogni accademia ottiene la propria sitemap e robots.txt, e Learning Manager genera automaticamente metotitoli, meta descrizioni e dati strutturati. Questa funzionalità richiede un dominio personalizzato su Adobe Learning Manager nativo.
+Il connettore Accesso ai dati di formazione (TDA), precedentemente disponibile per gli Amministratori di integrazione, è stato dichiarato obsoleto e la sua funzionalità è ora disponibile nelle impostazioni del catalogo pubblico.  Gli amministratori possono gestire i domini e il recupero dei dati inclusi negli elenchi e cercare gli endpoint dei servizi dal recapito dei dati nelle impostazioni del catalogo pubblico.
 
->[!NOTE]
->
->La documentazione relativa a questa funzione sarà disponibile a breve.
+**Funzionamento dei cataloghi pubblici**
+
+* Gli amministratori possono abilitare il catalogo pubblico dalle impostazioni avanzate, selezionare i cataloghi da visualizzare nell’accademia pubblica e controllare il modo in cui i motori di ricerca e gli assistenti AI scoprono le pagine di apprendimento pubbliche. Adobe Learning Manager supporta inoltre l&#39;individuazione tramite sitemap generati automaticamente, file robots.txt e dati strutturati. Per ulteriori informazioni, vedere [Esperienza senza accesso](../administrators/feature-summary/non-logged-in-experience.md).
+* Gli Autori possono creare e gestire contenuti di apprendimento che possono essere resi disponibili tramite cataloghi pubblici. Per ulteriori informazioni, visualizza [Crea un corso non registrato](/help/migrated/authors/feature-summary/non-logged-in-course.md).
+* Gli Allievi possono esplorare i contenuti di apprendimento disponibili pubblicamente senza accedere e scoprire opportunità di apprendimento pertinenti tramite i motori di ricerca e gli assistenti basati su intelligenza artificiale. Per ulteriori informazioni, visualizza [Esplora corsi senza accedere](../learners/feature-summary/non-logged-in-course-learners.md).
 
 **Virtual Coach:** Virtual Coach è una soluzione di gioco di ruolo e coaching basata sull&#39;intelligenza artificiale che consente agli Allievi di praticare conversazioni realistiche sul posto di lavoro. Supporta nove lingue e può essere utilizzato come risorsa formativa autonoma o incorporato in un corso.
 
@@ -1074,7 +1074,7 @@ Per ulteriori informazioni sul lettore Fluidic, consulta questo [articolo](/help
 
 * È stato risolto un problema a causa del quale gli Allievi che avevano completato un corso visualizzavano una schermata bianca durante la revisione dopo l’aggiornamento del modulo dei contenuti a una nuova versione.
 
-Inoltre, per i dettagli sulle imminenti modifiche a Adobe Learning Manager, consulta questo [articolo](https://experienceleague.adobe.com/it/docs/learning-manager/using/introduction/upcoming-changes-in-adobe-learning-manager).
+Inoltre, per i dettagli sulle imminenti modifiche a Adobe Learning Manager, consulta questo [articolo](https://experienceleague.adobe.com/en/docs/learning-manager/using/introduction/upcoming-changes-in-adobe-learning-manager).
 
 +++
 
@@ -2554,7 +2554,7 @@ In questo aggiornamento, un Allievo può caricare risorse come prova di completa
 
 Un Allievo può aprire un certificato esterno e caricare risorse quali file PDF, di testo o di immagine.
 
-Per ulteriori informazioni, consulta [***Caricamento di risorse in un certificato esterno***](../learners/feature-summary/ipad-android-tablet-users.md#externalcert).**&#x200B;**
+Per ulteriori informazioni, consulta [***Caricamento di risorse in un certificato esterno***](../learners/feature-summary/ipad-android-tablet-users.md#externalcert).****
 
 ### Problemi risolti in questa versione {#issuesfixedinthisrelease}
 
@@ -2932,7 +2932,7 @@ Data di pubblicazione: 20 giugno 2019
 
 **Cura automatica di contenuti**
 
-L’Apprendimento sociale consente ai contenuti pubblicati dagli allievi di essere selezionati in due modi: **Nessuna cura** e **Cura manuale**. In questa versione, Adobe Learning Manager migliora l’apprendimento sociale fornendo funzionalità di cura automatica basate su intelligenza artificiale. Una volta pubblicato, il contenuto viene analizzato per identificare se appartiene all’abilità per cui è stato pubblicato. In base al punteggio di confidenza, il contenuto viene pubblicato in diretta o inviato per la cura manuale. Per ulteriori informazioni, consulta *[**&#x200B; Cura auto-assistita &#x200B;**](../administrators/feature-summary/social-learning-configurations-as-an-admin.md#autocuration)**.***
+L’Apprendimento sociale consente ai contenuti pubblicati dagli allievi di essere selezionati in due modi: **Nessuna cura** e **Cura manuale**. In questa versione, Adobe Learning Manager migliora l’apprendimento sociale fornendo funzionalità di cura automatica basate su intelligenza artificiale. Una volta pubblicato, il contenuto viene analizzato per identificare se appartiene all’abilità per cui è stato pubblicato. In base al punteggio di confidenza, il contenuto viene pubblicato in diretta o inviato per la cura manuale. Per ulteriori informazioni, consulta *[** Cura auto-assistita **](../administrators/feature-summary/social-learning-configurations-as-an-admin.md#autocuration)**.***
 
 **Mappare abilità con domini di abilità**
 
@@ -3558,7 +3558,7 @@ Data di pubblicazione: 06 dicembre 2016.
 
 ### Miglioramento {#enhancement}
 
-Nell’ambito di questo aggiornamento, Learning Manager fornisce un endpoint <!-- [PATCH/users/{id}](<https://learningmanager.adobe.com/docs/Learning>Managerapi/v1/#!/user/patch_users_id) --> per aggiornare gli utenti in un’applicazione. Puoi accedere a questo endpoint API nel ruolo di Amministratore. Utilizzando&#x200B;**&#x200B;**&#x200B;questo endpoint puoi aggiornare le seguenti informazioni degli utenti di Learning Manager:
+Nell’ambito di questo aggiornamento, Learning Manager fornisce un endpoint <!-- [PATCH/users/{id}](<https://learningmanager.adobe.com/docs/Learning>Managerapi/v1/#!/user/patch_users_id) --> per aggiornare gli utenti in un’applicazione. Puoi accedere a questo endpoint API nel ruolo di Amministratore. Utilizzando****questo endpoint puoi aggiornare le seguenti informazioni degli utenti di Learning Manager:
 
 * Nome
 * E-mail
@@ -4068,7 +4068,7 @@ L’esportazione di dati di iscrizione non riusciva se uno degli allievi iscritt
 
 **Modelli e-mail**
 
-* La parola **partner,** che veniva utilizzata per rappresentare gruppi esterni,**&#x200B;** veniva **&#x200B;**&#x200B;rimossa dal corpo e dal titolo dei modelli e-mail. I gruppi esterni non vengono necessariamente chiamati partner.\
+* La parola **partner,** che veniva utilizzata per rappresentare gruppi esterni,**** veniva **** rimossa dal corpo e dal titolo dei modelli e-mail. I gruppi esterni non vengono necessariamente chiamati partner.\
   **Nota:** questo modello aggiornato non viene visualizzato se il modello predefinito è già stato modificato. Per visualizzare il modello aggiornato, fare clic su **Torna all&#39;originale** nella finestra di dialogo **Anteprima modello**.
 
 * L’URL non è cliccabile nell’e-mail ricevuta dagli Amministratori ogni volta che i modelli e-mail **Profilo creato (registrazione autonoma)** e **Profilo creato (Esterni/Partner)** venivano modificati. Questo problema è stato risolto.

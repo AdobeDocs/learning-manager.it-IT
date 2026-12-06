@@ -1,13 +1,15 @@
 ---
 title: Inviare un compito come team in Adobe Learning Manager
 description: Visualizza il tuo team, collabora all'assegnazione, carica un file per l'intero team e controlla i risultati della valutazione del tuo team.
-source-git-commit: 1d31211ef9f7ae0b7fd07985e2ae6bd1ec29deb1
+source-git-commit: f087a34e49c4bb160e5a92797415abc637ff5934
 workflow-type: tm+mt
-source-wordcount: '597'
+source-wordcount: '604'
 ht-degree: 0%
 ---
 
 # Inviare un compito come team in Adobe Learning Manager
+
+## Panoramica
 
 Visualizza il tuo team, collabora all&#39;assegnazione, carica un file per l&#39;intero team e controlla i risultati della valutazione del tuo team.
 
@@ -23,25 +25,23 @@ In un modulo di invio di file basato su team, qualsiasi membro del team può car
 
    ![Attività del team contrassegnata nella struttura del corso](assets/Group-Team-submission-and-rubric-based-assessments-image31.png "Attività del team nella struttura del corso")
 
-1. Seleziona **Visualizza membri del team** per visualizzare un elenco di altri Allievi che si trovano nello stesso team.
+2. Seleziona **Visualizza membri del team** per visualizzare un elenco di altri Allievi che si trovano nello stesso team.
 
    ![Elenco dei membri del team](assets/Group-Team-submission-and-rubric-based-assessments-image32.png "Membri del team")
 
-1. Se non fai ancora parte di un team, un messaggio ti informa che l&#39;attività inizia quando sei assegnato a un team. Contatta l’istruttore o l’amministratore.
-
-1. Se l’autore lo consente, visualizzate su cosa sarete valutati. È possibile leggere la descrizione del piano di valutazione e la descrizione di ogni parametro di valutazione. Non è possibile visualizzare le opzioni di risposta, i punti o la ponderazione.
+3. Se non fai ancora parte di un team, un messaggio ti informa che l&#39;attività inizia quando sei assegnato a un team. Contatta l’istruttore o l’amministratore.
+4. Se l’autore lo consente, visualizzate su cosa sarete valutati. È possibile leggere la descrizione del piano di valutazione e la descrizione di ogni parametro di valutazione. Non è possibile visualizzare le opzioni di risposta, i punti o la ponderazione.
 
 Riceverai una notifica e un&#39;e-mail quando verrai aggiunto o rimosso a un team, o da un team o quando verrà aggiunto o rimosso un membro del team.
 
 ## Invia il file del team
 
 1. Nella pagina della panoramica del corso, apri l’attività basata sul team.
-
-1. Concorda con il tuo team sul file da inviare. Seleziona **Carica**.
+2. Concorda con il tuo team sul file da inviare. Seleziona **Carica**.
 
    ![Opzione di caricamento per l&#39;attività basata sul team](assets/Group-Team-submission-and-rubric-based-assessments-image33.png "Opzione di caricamento")
 
-1. Carica il file. Lo stato cambia in **Valutazione in sospeso**. Tuttavia, puoi esaminare i tuoi documenti inviati e inviarli con un file diverso.
+3. Carica il file. Lo stato cambia in **Valutazione in sospeso**. Tuttavia, puoi esaminare i tuoi documenti inviati e inviarli con un file diverso.
 
    ![Stato valutazione in sospeso dopo il caricamento](assets/Group-Team-submission-and-rubric-based-assessments-image34.png "Stato valutazione in sospeso")
 
@@ -56,14 +56,10 @@ Per sostituire il file prima della sua approvazione, selezionare **Visualizza**/
 ## Visualizzare il risultato
 
 1. Apri l’attività basata sul team dopo che l’istruttore la ha valutata. Tutti i membri del team ricevono una notifica.
-
-1. Visualizzare lo stato, ad esempio Approvato o Rifiutato.
-
-1. Leggete i commenti dell’istruttore, se l’istruttore sceglieva di mostrarli.
-
-1. Se l&#39;attività dispone di un piano di valutazione, visualizzare il nome del revisore, l&#39;opzione selezionata per ogni parametro di valutazione, le risposte scritte e gli eventuali commenti. I punti per le singole opzioni non vengono visualizzati.
-
-1. Se il punteggio è attivo, visualizza il punteggio complessivo del tuo team.
+2. Visualizzare lo stato, ad esempio Approvato o Rifiutato.
+3. Leggete i commenti dell’istruttore, se l’istruttore sceglieva di mostrarli.
+4. Se l&#39;attività dispone di un piano di valutazione, visualizzare il nome del revisore, l&#39;opzione selezionata per ogni parametro di valutazione, le risposte scritte e gli eventuali commenti. I punti per le singole opzioni non vengono visualizzati.
+5. Se il punteggio è attivo, visualizza il punteggio complessivo del tuo team.
 
 Se l&#39;attività non richiede l&#39;approvazione, verrà valutata insieme al risultato.
 
@@ -73,8 +69,11 @@ Se l&#39;invio del team è stato rifiutato, leggi i commenti e carica un nuovo f
 
 ## Risoluzione dei problemi
 
-**L&#39;attività indica che è necessario essere assegnati a un team.** Non è ancora in una squadra. Contatta l’istruttore.
+**L&#39;attività indica che è necessario essere assegnati a un team.**
+Non è ancora in una squadra. Contatta l’istruttore.
 
-**Non puoi passare a un&#39;altra istanza.** Non puoi cambiare istanza dopo l&#39;invio da parte del tuo team. Il passaggio è consentito solo finché il team è sbloccato.
+**Non è possibile passare a un&#39;altra istanza.**
+Non puoi cambiare istanza dopo l&#39;invio da parte del tuo team. Il passaggio è consentito solo finché il team è sbloccato.
 
-**L&#39;invio è scomparso e lo stato indica in attesa di invio.** L&#39;istruttore non l&#39;ha inviato e hai ricevuto una notifica e un&#39;e-mail. Carica di nuovo il file. Non vengono visualizzati l&#39;invio o i commenti precedenti.
+**L&#39;invio è scomparso e lo stato indica in attesa di invio.**
+L&#39;istruttore non l&#39;ha inviato e hai ricevuto una notifica e un&#39;e-mail. Carica di nuovo il file. Non vengono visualizzati l&#39;invio o i commenti precedenti.

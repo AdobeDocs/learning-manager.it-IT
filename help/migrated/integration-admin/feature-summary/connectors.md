@@ -6,9 +6,9 @@ contentowner: mmanuel
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 881f7084eee643e8f3e91f89961332e310a6252b
 workflow-type: tm+mt
-source-wordcount: '1426'
+source-wordcount: '1457'
 ht-degree: 6%
 ---
 
@@ -244,7 +244,11 @@ Il connettore Accesso ai dati di formazione consente alle organizzazioni di crea
 - Creazione di esperienze di apprendimento headless.
 - Funzionalità avanzate di ricerca e filtraggio.
 
-Per ulteriori informazioni, vedere [Connettore Accesso ai dati di formazione](/help/migrated/integration-admin/feature-summary/training-data-access-connector.md).
+>[!NOTE]
+> 
+> A partire dalla versione di dicembre 2026 di M47, il connettore Accesso ai dati di formazione (TDA) è stato dichiarato obsoleto. Gli amministratori devono abilitare l’accesso ai metadati di formazione senza effettuare l’accesso tramite le impostazioni Attiva catalogo pubblico.
+
+Per ulteriori informazioni, consulta [Attivazione del catalogo pubblico](../../administrators/feature-summary/non-logged-in-experience.md).
 
 ## Connettori di e-commerce e marketing
 

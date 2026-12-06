@@ -6,7 +6,7 @@ exl-id: b5cbe224-e3ee-4ac2-8d9b-95249044dfa6
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: be7170bc8e384e0084eaa62b6f31ac0332bac6b5
+source-git-commit: f087a34e49c4bb160e5a92797415abc637ff5934
 workflow-type: tm+mt
 source-wordcount: '7194'
 ht-degree: 3%
@@ -406,25 +406,24 @@ Quando i corsi sono a pagamento, gli Autori possono specificare il prezzo del co
 
 Attiva la formazione automatica del team nelle impostazioni dell’Amministratore, in modo che Adobe Learning Manager raggruppi gli Allievi iscritti in team prima dell’avvio di ogni istanza del corso.
 
-Questa impostazione è facoltativa. Gli invii dei team funzionano senza tale strumento e gli istruttori possono creare i team manualmente.
+Questa impostazione è facoltativa. Gli invii dei team funzionano senza tale meccanismo e gli Istruttori possono creare i team manualmente.
 
 Quando attivi questa impostazione dell’account, Adobe Learning Manager raggruppa automaticamente gli Allievi iscritti nei team un determinato numero di giorni prima dell’inizio di ogni istanza del corso. L&#39;impostazione è disattivata per impostazione predefinita. Gli Autori possono modificare la pianificazione dei propri corsi e gli Istruttori possono comunque creare i team manualmente.
 
 1. Nell&#39;app di amministrazione, seleziona **Impostazioni** > **Generali**.
-
-1. Nella **sezione Formazione automatica del team per gli invii basati su team**, seleziona **Modifica**. L’opzione rimane disattivata per impostazione predefinita.
+2. In **Formazione automatica del team per la sezione degli invii basata su team**, seleziona **Modifica**. L’opzione rimane disattivata per impostazione predefinita.
 
    ![Sezione Formazione automatica team in Impostazioni generali](assets/Group-Team-submission-and-rubric-based-assessments-image1.png "Sezione Formazione automatica team")
 
-1. Seleziona la casella di controllo **Abilita**.
+3. Seleziona la casella di controllo **Abilita**.
 
    ![Abilita la casella di controllo per la formazione automatica del team](assets/Group-Team-submission-and-rubric-based-assessments-image2.png "Abilita la casella di controllo")
 
-1. In **Pianificazione della formazione del team**, immetti il numero di giorni nel campo **Creazione di team**. Il valore deve essere maggiore o uguale a 0. Questo campo è obbligatorio.
+4. In **Pianificazione della formazione del team**, immetti il numero di giorni nel campo **Creazione di team**. Il valore deve essere maggiore o uguale a 0. Questo campo è obbligatorio.
 
    ![Creare un campo teams nella pianificazione della formazione del team](assets/Group-Team-submission-and-rubric-based-assessments-image3.png "Pianificazione della formazione del team")
 
-1. Seleziona **Salva**.
+5. Seleziona **Salva**.
 
 L’impostazione funziona solo per i corsi che dispongono di un modulo di invio di file basato su team e di una data di inizio dell’istanza.
 
@@ -437,8 +436,8 @@ Adobe Learning Manager non applica la modifica ai corsi esistenti perché ciò p
 È possibile modificare l&#39;impostazione in qualsiasi momento. Qualunque cosa tu scelga, si applica a tutti i corsi creati successivamente, fino a quando non lo modifichi nuovamente. In questo modo è possibile impostare le policy adatte alla propria organizzazione.
 
 * Se disattivi l’impostazione, i corsi che utilizzano già la formazione automatica del team continuano a funzionare come configurati.
-* I team già formati rimangono al loro posto e gli istruttori possono ancora modificarli.
-* Quando gli Autori creano un nuovo corso, possono modificare la pianificazione di tale corso. Visualizza il modo in cui gli autori impostano le regole del team.
+* I team già formati rimangono al loro posto e gli Istruttori possono ancora modificarli.
+* Quando gli Autori creano un nuovo corso, possono modificare la pianificazione di tale corso. Visualizza come gli Autori impostano le regole del team.
 
 Dopo aver disattivato l&#39;impostazione, le squadre già formate rimarranno al loro posto. Gli Istruttori possono comunque modificarli.
 

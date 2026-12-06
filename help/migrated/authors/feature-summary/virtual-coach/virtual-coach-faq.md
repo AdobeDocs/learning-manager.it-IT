@@ -6,9 +6,9 @@ exl-id: b8955b04-4655-413a-b570-a05b1f76285c
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '1904'
+source-wordcount: '1960'
 ht-degree: 0%
 ---
 
@@ -29,9 +29,10 @@ Dipende dal tipo di persona selezionato. **Le persone di sistema** supportano so
 
 4. **Come si scrive un messaggio valido per l&#39;Assistente alla creazione condivisa basata su intelligenza artificiale?**
 Immettere una breve descrizione che descriva lo scenario, ad esempio `Handling price objections in enterprise sales` o `Pitching our new product to a buying committee`. L&#39;assistente AI pone quindi domande di follow-up per aiutarti a creare la panoramica, il personaggio AI e gli argomenti di valutazione. Fornisci il maggior contesto possibile sulla situazione, sul ruolo e sulle preoccupazioni del personaggio e su come vuoi misurare il successo — più dettagli nella tua descrizione iniziale significa meno avanti e indietro nella chat. Per un modello di messaggio più completo, consulta [raccolta di materiali per un ruolo di istruttore virtuale](/help/migrated/authors/feature-summary/virtual-coach/gather-materials-for-virtual-coach-role-play.md).
-
 5. **È possibile modificare un ruolo dopo la pubblicazione?**
 Sì. Le modifiche alle impostazioni del personaggio, agli argomenti e ad altre configurazioni hanno effetto immediato per qualsiasi gioco di ruolo non pubblicato. Se un ruolo è già pubblicato e assegnato agli allievi, ripubblicalo dopo aver apportato le modifiche affinché gli allievi possano vedere la versione più recente.
+
+   **Eccezione:** quattro impostazioni sono bloccate dopo la pubblicazione e non possono essere modificate: il punteggio minimo, le ponderazioni degli argomenti, il rapporto tra conoscenza e stile e l’opzione Consenti agli Allievi di caricare la propria presentazione. Il loro blocco garantisce coerenza in termini di punteggio, dati di completamento e creazione di report, in modo che ogni Allievo sia misurato in base allo stesso standard. Per ulteriori informazioni, visualizzare [Impostazioni bloccate dopo la pubblicazione](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing).
 
 Per domande generali sul prodotto, sulle licenze e sugli amministratori, consulta le [domande frequenti su Adobe Learning Manager Virtual Coach](/help/migrated/authors/feature-summary/virtual-coach/virtual-coach-faq.md).
 

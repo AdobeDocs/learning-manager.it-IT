@@ -6,9 +6,9 @@ exl-id: f37e93ef-6d76-4b7c-b4c3-f3f8c57b143c
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '4850'
+source-wordcount: '5730'
 ht-degree: 0%
 ---
 
@@ -147,6 +147,8 @@ Una volta compilate le informazioni pertinenti, seleziona **Salva**.
 >[!NOTE]
 >
 >Le modifiche alle impostazioni del personaggio hanno effetto immediato per qualsiasi gioco di ruolo non pubblicato. Se modifichi un ruolo già pubblicato e assegnato agli allievi, ripubblicalo per applicare il personaggio aggiornato alle sessioni future.
+>
+>Questo vale solo per le impostazioni dei singoli utenti. Il punteggio minimo, il peso degli argomenti, il rapporto tra conoscenza e stile e l’opzione di caricamento delle presentazioni degli Allievi vengono bloccati una volta pubblicato il gioco di ruolo, quindi la modifica e la ripubblicazione non possono modificarli. Per ulteriori informazioni, visualizzare [Impostazioni bloccate dopo la pubblicazione](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing).
 
 ## Configurare una presentazione per la simulazione
 
@@ -166,6 +168,8 @@ Una volta caricata una presentazione, l’opzione **Consenti agli Allievi di car
 Seleziona **Consenti agli Allievi di caricare la propria presentazione** se desideri che ogni Allievo si eserciti con la propria versione di un videoregistratore anziché con una condivisa. Ciò è utile quando gli Allievi vengono valutati in merito a una presentazione che hanno preparato personalmente, come una recensione aziendale o un discorso di vendita personalizzato. Questo interruttore è disabilitato per impostazione predefinita; quando è abilitato, gli allievi visualizzano un prompt di caricamento all’inizio della sessione.
 
 >[!NOTE]
+>
+>L’opzione di caricamento della presentazione per l’Allievo è bloccata dopo la pubblicazione. L’interruttore Consenti agli Allievi di caricare la propria presentazione non può essere modificato una volta pubblicato il ruolo. Le impostazioni delle presentazioni si bloccano durante la pubblicazione per mantenere coerenti l&#39;esperienza di apprendimento e i criteri di valutazione. La modifica successiva di questo interruttore creerebbe due esperienze diverse: alcuni allievi avrebbero utilizzato solo la presentazione standard, mentre altri avrebbero potuto caricare le proprie. Gli Allievi completavano effettivamente diverse versioni della stessa valutazione, quindi le loro prestazioni non potevano essere confrontate in modo equo. Potrebbe anche influire sulla coerenza con cui il personaggio dell&#39;intelligenza artificiale fornisce feedback, poiché le sue risposte potrebbero essere calibrate sul contenuto della presentazione previsto. Prima di attivare questo pulsante, è necessario caricare una presentazione predefinita, in modo che ogni Allievo disponga di almeno una presentazione, anche se non carica la propria. Per ulteriori informazioni, visualizzare [Impostazioni bloccate dopo la pubblicazione](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing).
 >
 >Assicurati che qualsiasi presentazione che carichi sia accessibile. Usa un contrasto di colore sufficiente, includi testo alternativo per le immagini ed evita contenuti che si basano solo sul colore per trasmettere il significato.
 
@@ -277,6 +281,10 @@ Ogni riga della tabella topics rappresenta un&#39;area di conversazione obbligat
 | Collegamento utile | Un URL facoltativo visualizzato nella pagina di analisi dell’Allievo insieme ai criteri di valutazione |
 | Crea o interrompi | Se questa opzione è attivata, se l’Allievo non risolve affatto questo argomento, il punteggio finale della simulazione è 0, indipendentemente dalle prestazioni su altri argomenti |
 
+>[!NOTE]
+>
+>Gli spessori degli argomenti vengono bloccati dopo la pubblicazione. La percentuale assegnata a ciascun argomento di valutazione (ad esempio, Gestione delle obiezioni = 25% e Conoscenza del prodotto = 30%) deve essere pari al 100%. Il peso degli argomenti determina direttamente il modo in cui vengono calcolati i punteggi. La modifica apportata dopo la pubblicazione avrebbe significato assegnare un punteggio agli Allievi precedenti in base a criteri diversi rispetto a quelli successivi. I dati storici sulle prestazioni non sarebbero più comparabili e le valutazioni completate potrebbero essere invalidate. Per ulteriori informazioni, visualizzare [Impostazioni bloccate dopo la pubblicazione](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing).
+
 ![](/help/migrated/authors/feature-summary/assets/virtual_coach6.png)
 *Ogni riga di argomento definisce cosa valutare, quanto vale e se è necessario passare.*
 
@@ -286,7 +294,7 @@ Ogni riga della tabella topics rappresenta un&#39;area di conversazione obbligat
 2. Selezionare **Aggiungi argomento**. Viene visualizzata una nuova riga con campi vuoti.
 3. Immettere il nome dell&#39;argomento nel campo **Argomento**. Utilizzare un&#39;etichetta breve e descrittiva che rifletta l&#39;area di conversazione, ad esempio `Opening and Rapport`, `Handling Objections` o `Agreeing Next Steps`.
 4. Immettere le linee guida di valutazione nel campo **Linee guida di valutazione**. Scrivi queste informazioni come istruzione di completamento partendo da &quot;Per trattare correttamente questo argomento, l’Allievo deve...&quot;
-5. Immetti una percentuale nel campo **Spessore**. Distribuisci i pesi in tutti gli argomenti in modo che il totale sia uguale al 100%.
+5. Immetti una percentuale nel campo **Spessore**. Distribuisci i pesi in tutti gli argomenti in modo che il totale sia uguale al 100%. Blocco dei pesi una volta pubblicato il gioco di ruolo.
 6. Facoltativamente, selezionare **Fare clic per aggiungere un video** per allegare un video di esempio oppure **Fare clic per aggiungere l&#39;URL** per allegare un collegamento utile, ad esempio un articolo della knowledge base o un cercapersone del prodotto.
 7. Facoltativamente, abilitare **Crea o interrompi** per gli argomenti non negoziabili.
 8. Ripetere l&#39;operazione per ogni argomento da includere, quindi selezionare **Fine**.
@@ -348,6 +356,10 @@ Durante la registrazione di un video, descrivere tutte le azioni contemporaneame
 >
 >Per le valutazioni formali, è tipico un punteggio di passaggio da 75 a 80. Per i giochi di ruolo in modalità pratica in cui l&#39;obiettivo è lo sviluppo di abilità piuttosto che la certificazione, considerare una soglia inferiore o abilitare **Modalità pratica**.
 
+>[!NOTE]
+>
+>**Il superamento del punteggio è bloccato dopo la pubblicazione**. È il punteggio minimo (ad esempio 70%, 80% o 90%) che un Allievo deve raggiungere per completare il gioco di ruolo. Una volta che gli Allievi avranno completato il gioco di ruolo, modificare il punteggio minimo richiesto comporterebbe l’incoerenza dei dati di completamento e dei report: gli Allievi che hanno superato il 70% verrebbero mantenuti a uno standard diverso da quelli valutati all’80%, pertanto i confronti tra le prestazioni e il monitoraggio della conformità non sarebbero più affidabili. Per ulteriori informazioni, visualizzare [Impostazioni bloccate dopo la pubblicazione](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing).
+
 **I pesi del punteggio IA** consentono di stabilire in che misura la componente Conoscenza (se l’Allievo ha trattato argomenti obbligatori e fornito informazioni accurate) e la componente Stile (ritmo, chiarezza, parole di riempimento, lunghezza della frase, energia) contribuiscono ciascuna al punteggio complessivo. Trascina il cursore per regolare il bilanciamento; i due valori sono sempre totali al 100% e l’impostazione predefinita è Conoscenza 70% / Stile 30%. Per indicazioni su come gli Allievi interpretano questi punteggi, consulta [il report sulle prestazioni degli istruttori virtuali](/help/migrated/learners/feature-summary/virtual-coach/understand-virtual-coach-performance-report.md).
 
 | Tipo di scenario | Rapporto consigliato | Causa |
@@ -356,6 +368,10 @@ Durante la registrazione di un video, descrivere tutte le azioni contemporaneame
 | Abilitazione alle vendite | 60% di conoscenza/40% di stile | Il recapito è importante quanto il messaggio nelle conversazioni con i clienti |
 | Sviluppo della leadership | Conoscenza 70% / Stile 30% | Equilibrato: sia il contenuto che il tono sono fondamentali nelle conversazioni tra persone |
 | Coaching della comunicazione | 40% di conoscenza/60% di stile | Lo stile è l’obiettivo di apprendimento principale |
+
+>[!NOTE]
+>
+>Il rapporto Conoscenza/Stile è bloccato dopo la pubblicazione. Questa è la divisione complessiva tra punteggio basato sulla conoscenza (quello che dice l’Allievo) e punteggio basato sullo stile (come lo dice), solitamente impostato come percentuali come 70% conoscenza / 30% stile. Come i pesi degli argomenti, questo rapporto determina fondamentalmente il modo in cui l&#39;intelligenza artificiale valuta le prestazioni. La sua modifica misurerebbe Allievi diversi rispetto a standard diversi, compromettendo l’analisi comparativa e il tracciamento dei progressi degli Allievi. Per ulteriori informazioni, visualizzare [Impostazioni bloccate dopo la pubblicazione](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing).
 
 **Abilita modalità pratica per gli Allievi** consente agli Allievi di richiedere suggerimenti durante la simulazione per tenerli sotto controllo, utile per l’apprendimento nella fase iniziale. Quando questa opzione è attivata, potete impostare **Numero massimo di suggerimenti per sessione** (valore predefinito 5, regolabile da 1 a 10) e la durata della visibilità dei suggerimenti (valore predefinito 30 secondi).
 
@@ -390,7 +406,45 @@ Queste impostazioni opzionali controllano come e quando termina la simulazione e
 
 **Abilita sottotitoli persona AI** visualizza il testo su schermo del messaggio del personaggio AI in tempo reale. Abilita questa opzione per gli Allievi con difficoltà di udito o che esercitano in una seconda lingua, per ambienti rumorosi o per scenari in cui la lettura delle parole esatte dell’utente è importante per comprendere le obiezioni sfumate.
 
-## Il ruolo di Virtual Coach in Publish
+## Impostazioni bloccate dopo la pubblicazione {#settings-locked-after-publishing}
+
+Una volta pubblicato un ruolo, le quattro impostazioni seguenti vengono bloccate. Il loro blocco mantiene coerenti il punteggio, i dati di completamento e i report, in modo che ogni Allievo sia misurato rispetto allo stesso standard.
+
+### Punteggio superato
+
+**Di cosa si tratta:** Il punteggio minimo (ad esempio 70%, 80% o 90%) che un Allievo deve raggiungere per completare il gioco di ruolo.
+
+**Perché è bloccato:** una volta che gli allievi hanno iniziato a completare il gioco di ruolo, la modifica del punteggio superato renderebbe incoerenti i dati di completamento e la segnalazione. Gli Allievi che hanno superato il 70% verrebbero mantenuti a uno standard diverso da quelli valutati all’80%, quindi i confronti delle prestazioni e il tracciamento della conformità non sarebbero più affidabili.
+
+### Spessori argomento
+
+****Descrizione:**** Percentuale assegnata a ciascun argomento di valutazione (ad esempio, Gestione obiezioni = 25% e Conoscenza del prodotto = 30%). Tutti i pesi per argomento devono essere pari al 100%.
+
+**Perché è bloccato:** Il peso degli argomenti determina direttamente la modalità di calcolo dei punteggi. La modifica apportata dopo la pubblicazione avrebbe significato assegnare un punteggio agli Allievi precedenti in base a criteri diversi rispetto a quelli successivi. I dati storici sulle prestazioni non sarebbero più comparabili e le valutazioni completate potrebbero essere invalidate.
+
+### Rapporto tra conoscenza e stile
+
+**Di cosa si tratta:** la divisione complessiva tra punteggio basato sulla conoscenza (quello fornito dall’Allievo) e punteggio basato sullo stile (come viene espresso), in genere impostato come percentuali quali 70% di conoscenza/30% di stile.
+
+**Perché è bloccato:** Come gli spessori degli argomenti, questo rapporto influisce fondamentalmente sul modo in cui l&#39;intelligenza artificiale valuta le prestazioni. La sua modifica misurerebbe Allievi diversi rispetto a standard diversi, compromettendo l’analisi comparativa e il tracciamento dei progressi degli Allievi.
+
+### Consenti agli Allievi di caricare la propria presentazione
+
+**Di cosa si tratta:** un interruttore nelle impostazioni di presentazione di un gioco di ruolo che consente agli Allievi di caricare la propria presentazione invece di utilizzare quella fornita.
+
+**Perché è bloccato:** Le impostazioni della presentazione si bloccano durante la pubblicazione per mantenere coerenti l&#39;esperienza di apprendimento e i criteri di valutazione. La modifica successiva di questo interruttore creerebbe due esperienze diverse: alcuni allievi avrebbero utilizzato solo la presentazione standard, mentre altri avrebbero potuto caricare le proprie. Gli Allievi completavano effettivamente diverse versioni della stessa valutazione, quindi le loro prestazioni non potevano essere confrontate in modo equo. Potrebbe anche influire sulla coerenza con cui il personaggio dell&#39;intelligenza artificiale fornisce feedback, poiché le sue risposte potrebbero essere calibrate sul contenuto della presentazione previsto.
+
+>[!NOTE]
+>
+>È necessario caricare una presentazione predefinita prima di attivare questo interruttore. In questo modo, ogni Allievo ha almeno una presentazione disponibile, anche se non carica la propria.
+>
+>Prima di selezionare Publish, rivedi il punteggio minimo, i pesi degli argomenti, il rapporto conoscenza/stile e l’impostazione di caricamento della presentazione per gli Allievi. Queste quattro impostazioni non possono essere modificate dopo la pubblicazione del gioco di ruolo. Per ulteriori informazioni, visualizzare [Impostazioni bloccate dopo la pubblicazione](#settings-locked-after-publishing).
+
+### Il ruolo di Virtual Coach in Publish
+
+>[!NOTE]
+>
+>Prima di selezionare **Publish**, rivedi il punteggio minimo, i pesi degli argomenti, il rapporto tra conoscenza e stile e l’impostazione di caricamento della presentazione per gli Allievi. Queste quattro impostazioni non possono essere modificate dopo la pubblicazione del gioco di ruolo. Per ulteriori informazioni, visualizzare [Impostazioni bloccate dopo la pubblicazione](#settings-locked-after-publishing).
 
 Dopo aver configurato tutte le sezioni, seleziona **Publish**.
 

@@ -3,23 +3,24 @@ description: Estendi Adobe Learning Manager in Claude, ChatGPT Enterprise e agen
 jcr-language: en_us
 title: Server Adobe Learning Manager Model Context Protocol
 exl-id: 8d0a25a6-1301-4f68-8db7-e3b1d3ff6537
-source-git-commit: 89aa1b5ab02eed8a61507ab162fcbbd384e6c5fc
+source-git-commit: 7e1fc94ef04248d9fe863ceedd7c9b2b4d9e5e97
 workflow-type: tm+mt
-source-wordcount: '765'
+source-wordcount: '792'
 ht-degree: 0%
 ---
 
 # Server Adobe Learning Manager Model Context Protocol
 
+## Panoramica
+
 Il Model Context Protocol (MCP) è uno standard aperto che consente a un client AI di individuare e richiamare strumenti esterni. Il server Adobe Learning Manager MCP espone gli strumenti per gli Allievi di Adobe Learning Manager a qualsiasi client compatibile con MCP, ad esempio un agente aziendale personalizzato, Claude o ChatGPT Enterprise. Gli Allievi ottengono la formazione e i progressi dal client che già utilizzano, mentre i contenuti e i record di apprendimento rimangono in Adobe Learning Manager.
 
 ## Come funziona
 
-Un Allievo invia una richiesta in lingua naturale a un client AI. Il client seleziona lo strumento Allievo più pertinente e chiama il server MCP con il token di accesso OAuth dell’Allievo. Adobe Learning Manager esegue lo strumento come tale Allievo e restituisce il risultato, quindi il client compone la risposta finale.
-
-Ogni chiamata riporta l’identità dell’Allievo. Un Allievo può quindi recuperare solo i contenuti e i record a cui è già autorizzato ad accedere.
-
-Il client AI chiama il server MCP, che indirizza ogni richiesta allo strumento Allievo corrispondente.
+* Un Allievo invia una richiesta in lingua naturale a un client AI. Il client seleziona lo strumento Allievo più pertinente e chiama il server MCP con il token di accesso OAuth dell’Allievo. Adobe Learning Manager esegue lo strumento come tale Allievo e restituisce il risultato, quindi il client compone la risposta finale.
+* Ogni chiamata riporta l’identità dell’Allievo. Un Allievo può quindi recuperare solo i contenuti e i record a cui è già autorizzato ad accedere.
+* Il client AI chiama il server MCP, che indirizza ogni richiesta allo strumento Allievo corrispondente.
+* Per domande sui contenuti di apprendimento, il modello e le istruzioni del client possono modificare la formulazione, la formattazione e il livello di dettaglio della risposta visualizzata rispetto a Adobe Learning Manager Learning Assistant.
 
 ## Funzionalità Allievo
 
@@ -30,7 +31,7 @@ Gli Allievi lavorano con il linguaggio naturale nel client AI che già utilizzan
 * Ottieni risposte basate sui contenuti di apprendimento.
 * Generare un percorso di apprendimento personalizzato dai propri obiettivi e salvarlo.
 
-Per l’elenco completo, visualizza il **riferimento agli strumenti per allievi**.
+Per l’elenco completo, visualizza [Riferimento agli strumenti per gli allievi](/help/migrated/learners/feature-summary/learner-tools-reference.md).
 
 ## Formazione per clienti e partner
 
@@ -51,7 +52,7 @@ Questo approccio consente alle organizzazioni di:
 
 ## Formazione dei dipendenti
 
-I dipendenti che già utilizzano un client di intelligenza artificiale, come Claude, possono ottenere le loro informazioni di apprendimento lì. Ad esempio, un dipendente può controllare l’apprendimento assegnato, rivedere le iscrizioni, trovare corsi su un argomento o chiedere un percorso di apprendimento, senza passare a Adobe Learning Manager. Per le richieste di esempio, scopri di più su [richieste di esempio per gli Allievi](/help/migrated/learners/feature-summary/sample-prompts-for-learners.md).
+I dipendenti che già utilizzano un client di intelligenza artificiale, come Claude, possono ottenere le loro informazioni di apprendimento lì. Ad esempio, un dipendente può controllare l’apprendimento assegnato, rivedere le iscrizioni, trovare corsi su un argomento o chiedere un percorso di apprendimento, senza passare a Adobe Learning Manager. Per le richieste di esempio, consulta [richieste di esempio per gli Allievi](/help/migrated/learners/feature-summary/sample-prompts-for-learners.md).
 
 Questo approccio consente ai dipendenti di:
 
@@ -73,7 +74,7 @@ La formazione per clienti e partner e quella per dipendenti utilizzano gli stess
 
 La configurazione è suddivisa in tre ruoli.
 
-* **Amministratore:** crea un&#39;applicazione client MCP in Adobe Learning Manager e la gestisce. Ulteriori informazioni sulla [configurazione di un server MCP](/help/migrated/administrators/feature-summary/configure-mcp-admin.md).
+* **Amministratore:** crea un&#39;applicazione client MCP in Adobe Learning Manager e la gestisce. Vedere [configurare un server MCP](/help/migrated/administrators/feature-summary/configure-mcp-admin.md).
 * **Amministratore del client AI:** aggiunge il server al client di intelligenza artificiale dell&#39;organizzazione, ad esempio Claude o ChatGPT Enterprise.
 * **Allievo:** seleziona **Connect** nel client AI, autentica la connessione e fornisce i dettagli del proprio account Adobe Learning Manager.
 

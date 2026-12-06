@@ -6,13 +6,15 @@ exl-id: c33ec5e4-0e96-4452-ada7-d48f9c71a123
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '926'
+source-wordcount: '969'
 ht-degree: 0%
 ---
 
 # Aggiunta di un ruolo di istruttore virtuale a un corso
+
+## Panoramica
 
 Publish è un ruolo di istruttore virtuale come risorsa formativa da aggiungere a un corso in modo che gli Allievi possano accedervi come parte di un percorso di apprendimento strutturato.
 
@@ -65,6 +67,8 @@ Una volta pubblicata la risorsa formativa, aggiungila a qualsiasi corso come mod
 >[!NOTE]
 >
 >Tutti gli aggiornamenti apportati alla risorsa formativa, comprese le modifiche ai contenuti di ruolo, sono riportati automaticamente in tutti i corsi a cui è stata aggiunta. Se il ruolo svolto fa parte di una valutazione formale, ripubblica la risorsa formativa dopo aver apportato le modifiche in modo che gli Allievi possano visualizzare la versione più recente.
+>
+>Ciò non si applica al punteggio minimo, ai pesi degli argomenti, al rapporto conoscenza/stile o all’opzione di caricamento della presentazione per gli Allievi. Vengono bloccati una volta pubblicato il gioco dei ruoli, quindi l&#39;aggiornamento della risorsa formativa non può modificarli. Per ulteriori informazioni, visualizzare [Impostazioni bloccate dopo la pubblicazione](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing).
 
 ## Creazione di un pacchetto di Virtual Coach come parte di un percorso di apprendimento
 
