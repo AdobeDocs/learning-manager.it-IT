@@ -1433,7 +1433,7 @@ N. Inspect indica il titolo effettivo, il codice/errorId e source.info. Alcuni e
 ## &#x200B;17. Risorse aggiuntive
 
 - [Scegliere il riferimento API Swagger USA, UE o APAC](#test-in-the-swagger-api-reference).
-- [Manuale per sviluppatori Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual).
-- [Guida utente di Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/user-guide).
+- [Manuale per sviluppatori Adobe Learning Manager](https://experienceleague.adobe.com/it/docs/learning-manager/using/integration/developer-manual).
+- [Guida utente di Adobe Learning Manager](https://experienceleague.adobe.com/it/docs/learning-manager/using/user-guide).
 
 Utilizzare il riferimento a livello di area per l&#39;host assegnato dell&#39;account. Seleziona Ruolo modifica la vista API, non le autorizzazioni dell’applicazione. Escludi token e dati personali dagli esempi condivisi di URL di richiesta, URL breve e risposta.

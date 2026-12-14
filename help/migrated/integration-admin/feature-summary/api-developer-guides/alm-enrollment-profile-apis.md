@@ -1404,9 +1404,9 @@ N. Un ID profilo numerico senza appartenenza corrispondente può produrre un ele
 
 ## Risorse aggiuntive
 
-- [Manuale per sviluppatori Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)
-- [Aggiunta e gestione degli utenti, inclusi i profili di registrazione esterni](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/add-users-user-groups)
-- [Risoluzione dei conflitti di registrazione utente esterno](https://experienceleague.adobe.com/en/docs/learning-manager/using/knowledge-base/register-issue-external-user)
+- [Manuale per sviluppatori Adobe Learning Manager](https://experienceleague.adobe.com/it/docs/learning-manager/using/integration/developer-manual)
+- [Aggiunta e gestione degli utenti, inclusi i profili di registrazione esterni](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/user-management/add-users-user-groups)
+- [Risoluzione dei conflitti di registrazione utente esterno](https://experienceleague.adobe.com/it/docs/learning-manager/using/knowledge-base/register-issue-external-user)
 - [Scegli il riferimento API Swagger locale e prova un’operazione](#test-in-the-swagger-api-reference)
 
 Utilizza le impostazioni utente esterno dell’Amministratore per le attività di profilo e appartenenza e le impostazioni dell’applicazione dell’Amministratore di integrazione per le concessioni e i token OAuth. Utilizza il riferimento API utente separato per ulteriori operazioni di gestione degli utenti; non presumere che questi endpoint di profilo ereditino i loro parametri o autorizzazioni.

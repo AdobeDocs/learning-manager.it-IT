@@ -6568,7 +6568,7 @@ L’Amministratore di integrazione gestisce le concessioni di applicazioni e le 
 
 ## Risorse aggiuntive
 
-- [Manuale per sviluppatori](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)
-- [Impostazioni e moderazione di Apprendimento sociale per Amministratori](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/social-learning-configurations-as-an-admin)
-- [Esperienza Allievo in Apprendimento sociale](https://experienceleague.adobe.com/en/docs/learning-manager/using/learner/social-learning-web-user)
+- [Manuale per sviluppatori](https://experienceleague.adobe.com/it/docs/learning-manager/using/integration/developer-manual)
+- [Impostazioni e moderazione di Apprendimento sociale per Amministratori](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/social-learning-configurations-as-an-admin)
+- [Esperienza Allievo in Apprendimento sociale](https://experienceleague.adobe.com/it/docs/learning-manager/using/learner/social-learning-web-user)
 - [Scegli il riferimento API dell’area account](#api-reference)

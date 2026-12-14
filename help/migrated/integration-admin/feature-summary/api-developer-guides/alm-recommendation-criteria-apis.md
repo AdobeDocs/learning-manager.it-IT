@@ -127,7 +127,7 @@ Ogni operazione pubblica una frequenza supportata di **15 richieste al minuto**.
 
 ### Configurare l’esperienza consigliata
 
-Segui [Recommendations in Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/introduction/recommendations-adobe-learning-manager) per il flusso di lavoro di configurazione dell&#39;account.
+Segui [Recommendations in Adobe Learning Manager](https://experienceleague.adobe.com/it/docs/learning-manager/using/introduction/recommendations-adobe-learning-manager) per il flusso di lavoro di configurazione dell&#39;account.
 
 1. **Amministratore:** aprite Recommendations nell&#39;app di amministrazione. Utilizza il flusso di lavoro Aggiorna e procedi, se applicabile, quindi configura i criteri di prodotto, ruolo e livello richiesti dall’account.
 2. **Amministratore:** aggiungere i valori dei criteri desiderati e verificarne lo stato attivo. La configurazione documentata del prodotto inizia con almeno due prodotti. Ciò è diverso dal requisito di almeno una scelta per ogni POST abilitata richiesto dall’Allievo; per i valori dei ruoli, segui il flusso di lavoro di impostazione dei criteri ruolo dell’account.
@@ -2012,9 +2012,9 @@ Gestire lo stato corretto elencato per l&#39;operazione in questa guida: POST pr
 
 | Risorsa | Elementi coperti |
 | --- | --- |
-| [Manuale per sviluppatori Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual) | Registrazione dell’applicazione, autorizzazioni OAuth, convenzioni API e flussi di lavoro generali per sviluppatori |
-| [Recommendations in Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/introduction/recommendations-adobe-learning-manager) | Impostazione dell’amministratore, preparazione dei dati, trasmissione in diretta, mappature degli autori e flussi di lavoro dei consigli degli allievi |
-| [Panoramica dei consigli basati sull&#39;intelligenza artificiale](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/ai-based-recommendations) | Informazioni di base sull’esperienza consigliata per l’intelligenza artificiale; utilizza la configurazione dell’account appropriata per i flussi di lavoro basati su criteri in questa guida |
+| [Manuale per sviluppatori Adobe Learning Manager](https://experienceleague.adobe.com/it/docs/learning-manager/using/integration/developer-manual) | Registrazione dell’applicazione, autorizzazioni OAuth, convenzioni API e flussi di lavoro generali per sviluppatori |
+| [Recommendations in Adobe Learning Manager](https://experienceleague.adobe.com/it/docs/learning-manager/using/introduction/recommendations-adobe-learning-manager) | Impostazione dell’amministratore, preparazione dei dati, trasmissione in diretta, mappature degli autori e flussi di lavoro dei consigli degli allievi |
+| [Panoramica dei consigli basati sull&#39;intelligenza artificiale](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/ai-based-recommendations) | Informazioni di base sull’esperienza consigliata per l’intelligenza artificiale; utilizza la configurazione dell’account appropriata per i flussi di lavoro basati su criteri in questa guida |
 | [Riferimento API Swagger USA](https://learningmanager.adobe.com/docs/primeapi/v2/) | Scegli Allievo per queste otto operazioni; utilizza l’host statunitense solo per un account assegnato a quell’area geografica. |
 | [Riferimento API Swagger UE](https://learningmanagereu.adobe.com/docs/primeapi/v2/) | Selettore del ruolo regionale e riferimento all’endpoint per un account UE |
 | [Riferimento API Swagger APAC](https://learningmanagerapac.adobe.com/docs/primeapi/v2/) | Selettore del ruolo regionale e riferimento all&#39;endpoint per un account APAC |

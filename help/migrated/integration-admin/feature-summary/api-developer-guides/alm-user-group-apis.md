@@ -134,7 +134,7 @@ Gli ambiti OAuth sono concessioni di applicazioni, non ruoli account. Un Amminis
 5. Prima di modificare un gruppo esistente, confermarne lo stato corrente, la modificabilità, le inclusioni dirette e l’appartenenza ereditata. Un utente visualizzato nell&#39;elenco dei membri effettivi non deve essere incluso direttamente.
 6. Se una directory, un&#39;integrazione HR, un&#39;importazione CSV o un altro processo di amministratore controlla gli attributi utente, coordina le modifiche con quel proprietario. Le modifiche agli attributi possono influire sui gruppi generati automaticamente e sui gruppi che dipendono da essi.
 
-Leggi [Gruppi di utenti in Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/user-group) per i flussi di lavoro di inclusione ed esclusione supportati dall&#39;interfaccia utente.
+Leggi [Gruppi di utenti in Adobe Learning Manager](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/user-management/user-group) per i flussi di lavoro di inclusione ed esclusione supportati dall&#39;interfaccia utente.
 
 ### Registra l’applicazione
 
@@ -1703,11 +1703,11 @@ Un Autore non sostituisce le autorizzazioni di gruppo o le concessioni OAuth. L�
 | [Riferimento API Swagger UE](https://learningmanagereu.adobe.com/docs/primeapi/v2/) | Punto di ingresso di riferimento regionale per un conto UE |
 | [Riferimento API Swagger APAC](https://learningmanagerapac.adobe.com/docs/primeapi/v2/) | Punto di ingresso di riferimento regionale per un account APAC |
 | [Informazioni di riferimento sulle API di France Swagger](https://learningmanagerfr.adobe.com/docs/primeapi/v2/) | Punto di ingresso di riferimento regionale per un conto in Francia |
-| [Manuale per sviluppatori Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual) | Registrazione dell’applicazione OAuth e concetti API v2 generali |
-| [Gruppi di utenti in Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/user-group) | Impostazione del gruppo di amministratori, regole di inclusione/esclusione, modifica, membri ed eliminazione |
-| [Cataloghi](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/catalogs) | Configurazione del catalogo, abilitazione e condivisione dei gruppi |
-| [Annunci](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/announcements) | Gruppi di destinatari dei suggerimenti e pubblicazione/pianificazione |
-| [API pubbliche asincrone per l&#39;appartenenza al gruppo di utenti](https://experienceleague.adobe.com/en/docs/learning-manager/using/api-changes/api-changes-alm#asynchronous-public-apis-for-user-group-membership) | Guida alla richiesta asincrona pubblica e alla correlazione |
-| [Webhook per l&#39;aggiunta e la rimozione dell&#39;iscrizione al gruppo di utenti](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/webhooks/webhooks#webhooks-for-adding-and-removing-user-group-membership) | Eventi di completamento, esempi di richiamata e configurazione dell’Amministratore di integrazione |
+| [Manuale per sviluppatori Adobe Learning Manager](https://experienceleague.adobe.com/it/docs/learning-manager/using/integration/developer-manual) | Registrazione dell’applicazione OAuth e concetti API v2 generali |
+| [Gruppi di utenti in Adobe Learning Manager](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/user-management/user-group) | Impostazione del gruppo di amministratori, regole di inclusione/esclusione, modifica, membri ed eliminazione |
+| [Cataloghi](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/catalogs) | Configurazione del catalogo, abilitazione e condivisione dei gruppi |
+| [Annunci](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/announcements) | Gruppi di destinatari dei suggerimenti e pubblicazione/pianificazione |
+| [API pubbliche asincrone per l&#39;appartenenza al gruppo di utenti](https://experienceleague.adobe.com/it/docs/learning-manager/using/api-changes/api-changes-alm#asynchronous-public-apis-for-user-group-membership) | Guida alla richiesta asincrona pubblica e alla correlazione |
+| [Webhook per l&#39;aggiunta e la rimozione dell&#39;iscrizione al gruppo di utenti](https://experienceleague.adobe.com/it/docs/learning-manager/using/integration/webhooks/webhooks#webhooks-for-adding-and-removing-user-group-membership) | Eventi di completamento, esempi di richiamata e configurazione dell’Amministratore di integrazione |
 
 Utilizza l’host regionale assegnato dell’account per le richieste di autorizzazione e API. Redigi token e informazioni personali prima di condividere i record Richiedi URL, Curl, risposte o webhook. Verificare le modifiche con i record di test approvati prima dell&#39;utilizzo in produzione.

@@ -165,7 +165,7 @@ Per un semplice test del modulo mappato, utilizzare il [payload di completamento
 
 Le opzioni `result.response`, i metadati descrittivi e le estensioni personalizzate rimangono utili nelle istruzioni recuperate anche quando non vengono renderizzate come colonne di trascrizione dedicate. Non promettere che ogni chiave personalizzata diventi un&#39;interfaccia utente ALM separata o una colonna report separata.
 
-Per la configurazione del prodotto e il flusso di lavoro dei report, consulta [xAPI in Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/xapi).
+Per la configurazione del prodotto e il flusso di lavoro dei report, consulta [xAPI in Learning Manager](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/xapi).
 
 ## Autenticazione, aree geografiche e intestazioni di richiesta
 
@@ -2579,9 +2579,9 @@ N. Omettendo o svuotando stateId viene selezionata l&#39;eliminazione della racc
 
 ## Risorse aggiuntive
 
-- [Configurazione e rapporti xAPI ALM](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/xapi).
+- [Configurazione e rapporti xAPI ALM](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/xapi).
 - [Concetti di stato e profilo di attività](https://xapi.com/blog/deep-dive-state-activity/), con le regole di aggiornamento/UUID dello stato specifiche di ALM illustrate in questa guida.
-- [Manuale per sviluppatori ALM](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual), per la registrazione delle applicazioni e la famiglia di API v2 separata.
+- [Manuale per sviluppatori ALM](https://experienceleague.adobe.com/it/docs/learning-manager/using/integration/developer-manual), per la registrazione delle applicazioni e la famiglia di API v2 separata.
 - [xAPI.com](https://xapi.com/) e [Panoramica sviluppatori](https://xapi.com/developer-overview/).
 - [Istruzioni 101](https://xapi.com/statements-101/).
 - [Definizioni attività](https://xapi.com/deep-dive-activity/).

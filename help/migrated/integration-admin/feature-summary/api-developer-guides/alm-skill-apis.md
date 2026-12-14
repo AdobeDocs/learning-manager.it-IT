@@ -1411,11 +1411,11 @@ L&#39;API segnala record mancanti come HTTP 400 con `code` `OBJECT_DOESNT_EXIST`
 
 Continua a creare la tua integrazione con queste risorse Adobe Learning Manager:
 
-- [Manuale per sviluppatori: autenticazione, modelli API, parametri ed esempi](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual).
+- [Manuale per sviluppatori: autenticazione, modelli API, parametri ed esempi](https://experienceleague.adobe.com/it/docs/learning-manager/using/integration/developer-manual).
 - [Riferimento API Swagger per area geografica](#test-in-the-swagger-api-reference). Selezionare il ruolo corrispondente all&#39;applicazione.
-- [Creazione e modifica di abilità e livelli](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/skills-levels).
-- [Abilità e livelli per gli Allievi](https://experienceleague.adobe.com/en/docs/learning-manager/using/learner/skills-levels).
-- [Importare abilità da origini esterne](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/import-skills-external-sources).
-- [Impossibile ottenere un’abilità dopo aver completato un corso](https://experienceleague.adobe.com/en/docs/learning-manager/using/knowledge-base/skill-not-achieved).
+- [Creazione e modifica di abilità e livelli](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/skills-levels).
+- [Abilità e livelli per gli Allievi](https://experienceleague.adobe.com/it/docs/learning-manager/using/learner/skills-levels).
+- [Importare abilità da origini esterne](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/import-skills-external-sources).
+- [Impossibile ottenere un’abilità dopo aver completato un corso](https://experienceleague.adobe.com/it/docs/learning-manager/using/knowledge-base/skill-not-achieved).
 
 Per un errore persistente, contatta il supporto Adobe Learning Manager con l&#39;endpoint, l&#39;account e gli ID record interessati, lo stato della risposta e i dettagli dell&#39;errore redatto. Non includere mai token di accesso o segreti client.

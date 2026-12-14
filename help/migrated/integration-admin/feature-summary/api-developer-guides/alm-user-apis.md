@@ -3708,11 +3708,11 @@ N. Restituisce le associazioni dell&#39;account, non una prova di identità o au
 
 Continua a creare la tua integrazione con queste risorse Adobe Learning Manager:
 
-- [Manuale per sviluppatori: autenticazione, modelli API, parametri ed esempi](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual).
+- [Manuale per sviluppatori: autenticazione, modelli API, parametri ed esempi](https://experienceleague.adobe.com/it/docs/learning-manager/using/integration/developer-manual).
 - [Riferimento API Swagger per area geografica](#test-in-the-swagger-api-reference). Selezionare il ruolo corrispondente all&#39;applicazione.
-- [Aggiungere e gestire utenti](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/add-users-user-groups).
-- [Configurazione dei cataloghi e condivisione](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/catalogs).
-- [Creare corsi e configurare istanze](https://experienceleague.adobe.com/en/docs/learning-manager/using/authors/courses).
-- [Imposta gamification](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/gamification).
+- [Aggiungere e gestire utenti](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/user-management/add-users-user-groups).
+- [Configurazione dei cataloghi e condivisione](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/catalogs).
+- [Creare corsi e configurare istanze](https://experienceleague.adobe.com/it/docs/learning-manager/using/authors/courses).
+- [Imposta gamification](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/gamification).
 
 Per un errore persistente, contatta il supporto Adobe Learning Manager con l’endpoint, gli ID account/record interessati, lo stato della risposta e i dettagli dell’errore redatto. Non includere mai token di accesso o segreti client.

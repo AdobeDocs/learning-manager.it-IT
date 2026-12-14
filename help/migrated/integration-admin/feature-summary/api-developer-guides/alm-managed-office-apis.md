@@ -104,7 +104,7 @@ Un token Allievo non può utilizzare questi percorsi sostituendo l’ID dello st
 | Amministratore e proprietario dell’integrazione | Stabilire a quale interfaccia utente, importazione CSV o connettore appartengono i valori di archivio e i dati utente | Un&#39;importazione successiva può influire sui dati letti dall&#39;applicazione. Coordina le modifiche con il proprietario. |
 | Autore | Nessuna configurazione di Office gestito o sostituzione delle autorizzazioni | Le autorizzazioni per la creazione di contenuti non autorizzano queste operazioni. |
 
-Per i passaggi documentati dell&#39;interfaccia utente, vedere [Campi attivi](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/active-fields) e [Aggiungere utenti in Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/add-users-user-groups).
+Per i passaggi documentati dell&#39;interfaccia utente, vedere [Campi attivi](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/user-management/active-fields) e [Aggiungere utenti in Adobe Learning Manager](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/user-management/add-users-user-groups).
 
 ### Pianifica il campo del punto vendita prima di abilitare la gestione
 
@@ -1247,13 +1247,13 @@ Gestisci la configurazione come 204, l&#39;assegnazione come 201 e la rimozione 
 
 ## Risorse aggiuntive
 
-- [Manuale per sviluppatori Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)
+- [Manuale per sviluppatori Adobe Learning Manager](https://experienceleague.adobe.com/it/docs/learning-manager/using/integration/developer-manual)
 - [API di Office gestite nella Guida di riferimento per gli Stati Uniti](https://learningmanager.adobe.com/docs/primeapi/v2/#!/managed_office)
 - [Informazioni di riferimento sulle API di Swagger (USA)](https://learningmanager.adobe.com/docs/primeapi/v2/)
 - [Riferimento API Swagger UE](https://learningmanagereu.adobe.com/docs/primeapi/v2/)
 - [Informazioni di riferimento sulle API di APAC Swagger](https://learningmanagerapac.adobe.com/docs/primeapi/v2/)
 - [Informazioni di riferimento sulle API di France Swagger](https://learningmanagerfr.adobe.com/docs/primeapi/v2/)
-- [Configura campi attivi](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/active-fields)
-- [Aggiunta di utenti e gestione dei ruoli utente](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/add-users-user-groups)
+- [Configura campi attivi](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/user-management/active-fields)
+- [Aggiunta di utenti e gestione dei ruoli utente](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/user-management/add-users-user-groups)
 
 Utilizzare il riferimento API per l&#39;area dell&#39;account, testare le modifiche con i dati di test approvati e confermare gli uffici e i ruoli risultanti prima di applicare il flusso di lavoro agli utenti della produzione.

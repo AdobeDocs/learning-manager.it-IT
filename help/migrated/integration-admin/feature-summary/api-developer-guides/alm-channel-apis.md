@@ -124,7 +124,7 @@ La configurazione del canale è di proprietà dell&#39;**amministratore**.
 
 1. Nell&#39;interfaccia Amministratore, seleziona **Impostazioni canali** e abilita la funzione Canale.
 2. Nella scheda **Canali**, seleziona **Aggiungi canale**. Immetti il nome e la descrizione del canale, scegli **Pagina Web** o **Pagina di conversazione** e immetti l&#39;URL di origine.
-3. Per il contenuto Confluence Cloud, completare l&#39;impostazione dell&#39;autenticazione di origine descritta in [Crea canali](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/create-channels). I dettagli dell’autenticazione dell’origine non devono includere esempi di API e registri condivisi.
+3. Per il contenuto Confluence Cloud, completare l&#39;impostazione dell&#39;autenticazione di origine descritta in [Crea canali](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/create-channels). I dettagli dell’autenticazione dell’origine non devono includere esempi di API e registri condivisi.
 4. Imposta **Visibile agli Allievi** per il canale desiderato. Configura **Sincronizzazione automatica** separatamente; la visibilità degli Allievi e la sincronizzazione automatica sono impostazioni diverse.
 5. Utilizza **Prova ora** per verificare che l&#39;origine configurata generi video, quindi crea o salva il canale.
 6. Se necessario, configurare il colore del tema del canale, la frequenza di ricerca per indicizzazione e la profondità di ricerca per indicizzazione in **Mostra impostazioni avanzate**. L&#39;interfaccia utente supporta una profondità massima di ricerca per indicizzazione pari a 2. Si tratta di un&#39;impostazione di ricerca per indicizzazione dell&#39;origine e non di una profondità di inclusione API.
@@ -1659,9 +1659,9 @@ Queste risposte non forniscono un valore summaryLabel. Costruire la visualizzazi
 
 ## Risorse aggiuntive
 
-- [Manuale per sviluppatori Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)
-- [Creazione di canali come amministratore](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/create-channels)
-- [Scopri e interagisci con i canali come Allievo](https://experienceleague.adobe.com/en/docs/learning-manager/using/learner/discover-and-engage-with-channels)
+- [Manuale per sviluppatori Adobe Learning Manager](https://experienceleague.adobe.com/it/docs/learning-manager/using/integration/developer-manual)
+- [Creazione di canali come amministratore](https://experienceleague.adobe.com/it/docs/learning-manager/using/admin/create-channels)
+- [Scopri e interagisci con i canali come Allievo](https://experienceleague.adobe.com/it/docs/learning-manager/using/learner/discover-and-engage-with-channels)
 - [Informazioni di riferimento sulle API di Swagger (USA)](https://learningmanager.adobe.com/docs/primeapi/v2/)
 - [Riferimento API Swagger UE](https://learningmanagereu.adobe.com/docs/primeapi/v2/)
 - [Informazioni di riferimento sulle API di APAC Swagger](https://learningmanagerapac.adobe.com/docs/primeapi/v2/)
