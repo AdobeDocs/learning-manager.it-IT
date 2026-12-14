@@ -1367,7 +1367,7 @@ I flussi di lavoro seguenti mostrano come si integrano le operazioni. Prima di e
 
 1. Chiama `GET /search` con la query, i filtri, il limite di pagine e l&#39;ordinamento richiesto dalla pagina. Usa `POST /search/query` se preferisci inviare la stessa ricerca di un corpo JSON.
 2. Mentre l’Allievo digita, chiama `GET /search/suggestions` con il testo digitato. Utilizzate il parametro limit per controllare il numero di suggerimenti.
-3. Visualizza la prima pagina. Per la pagina successiva, invia il valore del cursore] della pagina [ dall&#39;oggetto links. Interrompi quando non viene restituito alcun collegamento successivo o l&#39;elenco dei dati è vuoto.
+3. Visualizza la prima pagina. Per la pagina successiva, invia il valore del cursore&rbrack; della pagina &lbrack; dall&#39;oggetto links. Interrompi quando non viene restituito alcun collegamento successivo o l&#39;elenco dei dati è vuoto.
 4. Quando l’Allievo modifica la query o un filtro, ricomincia senza cursore.
 5. Per ripristinare l’ultima ricerca dell’Allievo, memorizza i valori della query e del filtro nell’app. Non utilizzare un cursore come punto di ripristino.
 
