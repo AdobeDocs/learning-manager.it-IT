@@ -3,7 +3,7 @@ description: Scopri come gli Autori creano un percorso di apprendimento nell’a
 jcr-language: en_us
 title: Interfaccia utente di creazione LP
 exl-id: 5b957eb9-c1ed-4d9a-adee-a886f96977dc
-source-git-commit: 50de25139d7095c930f785bcb8fb6ac2c0b68774
+source-git-commit: bd2dd26307914a7e3317c8e8ba859a8a3d40503d
 workflow-type: tm+mt
 source-wordcount: '581'
 ht-degree: 0%
@@ -38,7 +38,7 @@ L’Autore può creare un percorso di apprendimento che gli Allievi potranno uti
 
    >[!NOTE]
    >
-   > In qualsiasi momento, prima di salvare, è possibile aggiungere una nuova lingua selezionando la scheda **Aggiungi nuova lingua**, selezionando una lingua dall&#39;elenco e quindi selezionando **Salva**. L&#39;inglese è la lingua predefinita.
+   >In qualsiasi momento, prima di salvare, è possibile aggiungere una nuova lingua selezionando la scheda **Aggiungi nuova lingua**, selezionando una lingua dall&#39;elenco e quindi selezionando **Salva**. L&#39;inglese è la lingua predefinita.
 
    ![](assets/lp_auth2.png)
 
